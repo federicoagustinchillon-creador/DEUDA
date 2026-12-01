@@ -75,7 +75,7 @@ Fuente: elaboración propia.
 
 ### Raíz unitaria
 
-ADF (Dickey y Fuller, 1979; hipótesis nula: raíz unitaria) y KPSS (Kwiatkowski et al., 1992; hipótesis nula: estacionariedad), con constante. Una serie se clasifica como estacionaria solo si ADF rechaza y KPSS no rechaza al 5%, y con raíz unitaria en el caso inverso. Zivot y Andrews (1992) permiten un quiebre endógeno en el nivel. Ventana 1996-2025. Especificación: en ADF y en Zivot y Andrews, el número de rezagos de las diferencias se elige por el criterio de Akaike hasta el máximo de la regla de Schwert (1989), con constante y sin tendencia; en KPSS, con constante, el ancho de banda es el que elige el procedimiento automático de Hobijn et al. (2004). Los p-valores de KPSS se interpolan entre 0,01 y 0,10, por lo que se escriben como desigualdades en los extremos.
+ADF (Dickey y Fuller, 1979; hipótesis nula: raíz unitaria) y KPSS (Kwiatkowski et al., 1992; hipótesis nula: estacionariedad), con constante. Una serie se clasifica como estacionaria solo si ADF rechaza y KPSS no rechaza al 5%, y con raíz unitaria en el caso inverso. Zivot y Andrews (1992) permiten un quiebre endógeno en el nivel. Ventana 1996-2025. Especificación: en ADF (con constante y sin tendencia) y en Zivot y Andrews (quiebre en nivel, con selección automática `autolag` por Akaike en `statsmodels`), el número de rezagos de las diferencias se elige por el criterio de Akaike hasta el máximo de la regla $l_{12}$ de Schwert (1989) implementada por defecto en `statsmodels`; en KPSS, con constante, el ancho de banda es el que elige el procedimiento automático de Hobijn et al. (2004). Los p-valores de KPSS se interpolan entre 0,01 y 0,10, por lo que se escriben como desigualdades en los extremos.
 
 **Tabla A.5. Pruebas de raíz unitaria y quiebre estructural (1996-2025)**
 
@@ -94,7 +94,7 @@ Fuente: elaboración propia.
 
 ### Quiebres estructurales
 
-El procedimiento de Bai y Perron (2003) sobre la media de la deuda federal bruta (1996-2025), con el número de quiebres elegido por el criterio de Schwarz, encuentra 3 quiebres: 2001T4, 2006T2, 2018T1. Entran como variables binarias de escalón en el SVARX los de 2006T2 y 2018T1; el que coincide con un cambio de gobierno lo reemplazan las binarias presidenciales.
+El algoritmo de programación dinámica de Bai y Perron (2003) sobre la media de la deuda federal bruta (1996-2025), seleccionando operativamente el número de quiebres mediante el criterio de Schwarz (aunque Bai y Perron, 2003, sec. 5.4, advierten que Schwarz tiende a sobreestimar quiebres ante alta persistencia y recomiendan pruebas secuenciales, razón adicional por la que se informa la robustez sin quiebres), encuentra 3 quiebres: 2001T4, 2006T2, 2018T1. Entran como variables binarias de escalón en el SVARX los de 2006T2 y 2018T1; el que coincide con un cambio de gobierno lo reemplazan las binarias presidenciales.
 
 ### Binarias presidenciales
 
@@ -291,7 +291,7 @@ Fuente: elaboración propia.
 
 ## A.10 Robustez completa
 
-La Tabla A.15 muestra la probabilidad de no estabilización y el ancho del abanico, y la Tabla A.16, el reparto de la varianza y el efecto de la FED. Entre corchetes, intervalos de 90%: de Hall, salvo las participaciones y varianzas y la diferencia entre *shocks* no fiscales y fiscal, que usan percentiles simples de las réplicas. Las columnas de la definición operativa del FMI usan la reconstrucción de la sección 4.6: los impulsores del escenario en el año final más el *shock* promedio de cada trayectoria, sin variación del tipo de cambio real ni ajuste *stock*-flujo (FMI, 2022, recuadro 3). La columna de la deuda de la senda de la FED se muestra con dos decimales para distinguir los intervalos que tocan el cero. "No se informa": más de 1% de las réplicas (10% en la columna del reparto de la varianza) tiene trayectorias explosivas que dominan la media o la varianza de la deuda. Todas las especificaciones usan los mismos números aleatorios, de modo que las diferencias entre filas no provienen del sorteo. Las filas a la manera del FMI no tienen intervalo porque ese procedimiento no estima parámetros.
+La Tabla A.15 muestra la probabilidad de no estabilización y el ancho del abanico, y la Tabla A.16, el reparto de la varianza y el efecto de la FED. Entre corchetes, intervalos de 90%: de Hall, salvo las participaciones y varianzas y la diferencia entre *shocks* no fiscales y fiscal, que usan percentiles simples de las réplicas. Las columnas de la definición operativa del FMI usan la reconstrucción de la sección 4.6: los impulsores del escenario en el año final más el *shock* promedio de cada trayectoria, sin variación del tipo de cambio real ni ajuste *stock*-flujo (FMI, 2022, recuadro 3 y párr. 63). La columna de la deuda de la senda de la FED se muestra con dos decimales para distinguir los intervalos que tocan el cero. "No se informa": más de 1% de las réplicas (10% en la columna del reparto de la varianza) tiene trayectorias explosivas que dominan la media o la varianza de la deuda. Todas las especificaciones usan los mismos números aleatorios, de modo que las diferencias entre filas no provienen del sorteo. Las filas a la manera del FMI no tienen intervalo porque ese procedimiento no estima parámetros.
 
 **Tabla A.15. Robustez: probabilidad de no estabilización y ancho del abanico**
 

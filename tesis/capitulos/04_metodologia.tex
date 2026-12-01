@@ -68,8 +68,8 @@ Entra en la identidad; el coeficiente de la deuda rezagada es la
 reacción fiscal de Bohn (1998). \\
 EMBI & Endógena & Riesgo país, parte de la tasa en dólares. \\
 TCRM & Endógena & Valuación de la deuda en moneda extranjera (Calvo et
-al., 2003); es el índice que usa el FMI (2026, anexo II, cuadro 6, nota
-1). \\
+al., 2003); aproxima el tipo de cambio real efectivo de fin de período
+usado por el FMI (2026, anexo II, cuadro 6, nota 1). \\
 Deuda federal bruta (\% del PIB) & Predeterminada: entra rezagada y
 evoluciona por la identidad & Retroalimentación de la deuda (Favero y
 Giavazzi, 2007). En la extensión la reemplaza la deuda consolidada con
@@ -342,36 +342,40 @@ módulo menor que uno, condición para las respuestas al impulso y la
 simulación (Lütkepohl, 2005, cap. 2). Entre los órdenes estables se toma
 el del criterio de Schwarz, que Ivanov y Kilian (2005) recomiendan para
 datos trimestrales con menos de 120 observaciones (la muestra efectiva
-es de 111); si sus residuos rechazan la ausencia de autocorrelación
-(Portmanteau, 12 rezagos, 5\%; Hosking, 1980), se toma el menor orden
-mayor que la elimine (Lütkepohl, 2005, sec.~4.4). Si ninguno la elimina,
-se usa el orden del criterio de Hannan-Quinn. En la especificación
-principal, Schwarz elige uno, con residuos autocorrelacionados (p
-\textless{} 0,001), y ningún orden estable pasa la prueba al 5\%. El
-criterio de Hannan-Quinn elige dos rezagos (p = 0,031 en la prueba
-Portmanteau; con tres, p = 0,014), con un autovalor máximo de 0,776. La
-autocorrelación residual leve que queda se informa como una limitación
-(sección 7.6), y los resultados se presentan también con uno y con tres
-rezagos (sección 6.6 y Apéndice, sección A.10). Akaike elige seis, un
-orden inestable (raíz máxima 1,008) (Apéndice, sección A.4).
+es de 111); si sus residuos rechazan la ausencia de autocorrelación en
+la prueba Portmanteau multivariada asintótica con 12 rezagos al 5\%
+(Lütkepohl, 2005, sec.~4.4), se toma el menor orden mayor que la
+elimine. Si ninguno la elimina, se usa el orden del criterio de
+Hannan-Quinn. En la especificación principal, Schwarz elige uno, con
+residuos autocorrelacionados (p \textless{} 0,001), y ningún orden
+estable pasa la prueba al 5\%. El criterio de Hannan-Quinn elige dos
+rezagos (p = 0,031 en la prueba Portmanteau; con tres, p = 0,014), con
+un autovalor máximo de 0,776. La autocorrelación residual leve que queda
+se informa como una limitación (sección 7.6), y los resultados se
+presentan también con uno y con tres rezagos (sección 6.6 y Apéndice,
+sección A.10). Akaike elige seis, un orden inestable (raíz máxima 1,008)
+(Apéndice, sección A.4).
 
 La estimación central usa los parámetros de mínimos cuadrados ordinarios
 (MCO). Los intervalos de 90\% salen de un \emph{bootstrap} de bloques
-móviles de cuatro trimestres sobre los residuos, de diseño recursivo, en
-el que la deuda también se regenera (Brüggemann et al., 2016). Esos
-autores muestran que el \emph{bootstrap} salvaje no reproduce la
-estructura de cuarto orden de las innovaciones, de la que dependen las
-respuestas estructurales, y no se usa. Los intervalos son percentiles de
-Hall (1992), que corrigen el sesgo de la distribución \emph{bootstrap}
-respecto de la estimación puntual. Como el remuestreo es en bloques,
-preserva la heterocedasticidad condicional de forma desconocida, que
-aparece en la ecuación del TCRM (Apéndice, sección A.5). Para las
-varianzas y las participaciones de la descomposición, que son cantidades
-acotadas, los intervalos son percentiles simples de las réplicas y no de
-Hall. La corrección de sesgo de Kilian (1998) se informa como robustez.
-Se usan 1.000 réplicas. Con 200, cada cola de un intervalo de 95\%, que
-es el que se emplea para la corrección de Bonferroni, quedaba definida
-por unas cinco observaciones y su precisión empírica era insuficiente.
+móviles de cuatro trimestres sobre los residuos, de diseño recursivo
+(Brüggemann et al., 2016), adaptado para regenerar también la serie de
+deuda mediante un sistema auxiliar. Brüggemann et al.~(2016) muestran
+que en VAR estables con heterocedasticidad condicional de forma
+desconocida e innovaciones sin autocorrelación serial el
+\emph{bootstrap} salvaje no reproduce la estructura de cuarto orden de
+las innovaciones, de la que dependen las respuestas estructurales, y por
+eso no se usa. Los intervalos son percentiles de Hall (1992), que
+corrigen el sesgo de la distribución \emph{bootstrap} respecto de la
+estimación puntual. Como el remuestreo es en bloques, preserva la
+heterocedasticidad condicional de forma desconocida, que aparece en la
+ecuación del TCRM (Apéndice, sección A.5). Para las varianzas y las
+participaciones de la descomposición, que son cantidades acotadas, los
+intervalos son percentiles simples de las réplicas y no de Hall. La
+corrección de sesgo de Kilian (1998) se informa como robustez. Se usan
+1.000 réplicas. Con 200, cada cola de un intervalo de 95\%, que es el
+que se emplea para la corrección de Bonferroni, quedaba definida por
+unas cinco observaciones y su precisión empírica era insuficiente.
 
 \section{Simulación de Monte Carlo}
 
@@ -458,10 +462,11 @@ La medida principal es una reconstrucción de la definición operativa del
 FMI, la que el organismo usa para las cifras con que se compara H1b;
 como el FMI no publica el cálculo, la tesis la reconstruye a partir de
 su guía. El resultado primario que estabiliza la deuda se calcula sin
-variación del tipo de cambio real ni ajuste \emph{stock}-flujo, con las
-variables promediadas a lo largo de la trayectoria (FMI, 2022, recuadro
-3). La tesis usa los impulsores del escenario en el año \(T\) más el
-desvío promedio de la trayectoria desde 2026,
+variación del tipo de cambio real ni ajuste \emph{stock}-flujo,
+combinando los impulsores del escenario en el año final con el desvío
+promedio de la trayectoria (FMI, 2022, recuadro 3 y párr. 63). La tesis
+usa los impulsores del escenario en el año \(T\) más el desvío promedio
+de la trayectoria desde 2026,
 
 \[pb^{*FMI}_T = d_{T-1}\left(\frac{1 + i_T + (1-a)\,\bar{x}_T}{(1+\pi_T)(1+g_T+\bar{g}_T)} - 1\right) + ri_T,\]
 
@@ -519,25 +524,25 @@ de 5,33\% y a 3,90\% a fines de 2025. El nivel sube 5,25 puntos, baja
 \subsection{Variantes}
 
 En el canal de tasas domésticas, el desvío del EMBI reprecia también la
-deuda en pesos, porque el costo del crédito soberano es la tasa
-internacional más la prima de riesgo en cualquier moneda (Neumeyer y
-Perri, 2005; Uribe y Yue, 2006). La variante a la manera del FMI aplica
-su procedimiento (FMI, 2021, anexo VI; FMI y Mecanismo Europeo de
-Estabilidad {[}ESM{]}, 2023): desvíos respecto de la media de los cuatro
-impulsores anuales de la ventana 1996-2025 (tasa real efectiva,
-crecimiento, depreciación real y resultado primario; el primer año con
-los cuatro impulsores es 1997), remuestreados en bloques de dos años,
-con la misma identidad y punto de partida, y con las dos métricas. Las
-demás variantes quitan la retroalimentación, usan el resultado primario
-con rentas de la propiedad, usan uno o tres rezagos, omiten los
-quiebres, las binarias presidenciales o los \emph{shocks} de
-2001T4-2005T3, usan solo el EMBI observado (datos desde 1999, sin
-empalme), empiezan en 2004, anulan el ajuste \emph{stock}-flujo,
-corrigen el sesgo o usan el escenario de 2025. Con la principal suman 21
-especificaciones del SVARX. Dos de ellas son equivalentes y dan los
-mismos resultados. Con una elasticidad cíclica de cero, el \emph{shock}
-fiscal absorbe toda la covarianza con el crecimiento, igual que en el
-ordenamiento de Cholesky con el resultado primario primero.
+deuda en pesos como ejercicio de sensibilidad que traslada al tramo en
+moneda local la prima de riesgo soberano documentada para deuda en
+dólares (Neumeyer y Perri, 2005; Uribe y Yue, 2006). La variante a la
+manera del FMI aplica su procedimiento (FMI, 2021, anexo VI; FMI, 2023):
+desvíos respecto de la media de los cuatro impulsores anuales de la
+ventana 1996-2025 (tasa real efectiva, crecimiento, depreciación real y
+resultado primario; el primer año con los cuatro impulsores es 1997),
+remuestreados en bloques de dos años, con la misma identidad y punto de
+partida, y con las dos métricas. Las demás variantes quitan la
+retroalimentación, usan el resultado primario con rentas de la
+propiedad, usan uno o tres rezagos, omiten los quiebres, las binarias
+presidenciales o los \emph{shocks} de 2001T4-2005T3, usan solo el EMBI
+observado (datos desde 1999, sin empalme), empiezan en 2004, anulan el
+ajuste \emph{stock}-flujo, corrigen el sesgo o usan el escenario de
+2025. Con la principal suman 21 especificaciones del SVARX. Dos de ellas
+son equivalentes y dan los mismos resultados. Con una elasticidad
+cíclica de cero, el \emph{shock} fiscal absorbe toda la covarianza con
+el crecimiento, igual que en el ordenamiento de Cholesky con el
+resultado primario primero.
 
 El procedimiento del FMI genera \emph{shocks} en forma reducida, sin
 separar el fiscal del cambiario ni aislar la FED, y no permite
