@@ -31,6 +31,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.dates as mdates  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
+from matplotlib.ticker import FuncFormatter  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
@@ -52,6 +53,15 @@ plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.righ
 # deuda del sector publico consolidado con el BCRA (neta de tenencias intra sector publico).
 CONTROL_FEDERAL = {2023: 154.6, 2024: 84.7, 2025: 80.3}
 CONTROL_CONSOLIDADA = {2023: 111.1, 2024: 53.6, 2025: 52.1}
+
+
+def _fmt_coma(decimales: int) -> FuncFormatter:
+    """Formatea ejes numericos con coma decimal espanola y signo menos tipografico."""
+    def _f(x: float, _pos: int) -> str:
+        if abs(x) < 1e-12:
+            x = 0.0
+        return f"{x:.{decimales}f}".replace(".", ",").replace("-", "\u2212")
+    return FuncFormatter(_f)
 
 
 def leer(rel: str) -> pd.DataFrame:
@@ -89,7 +99,7 @@ def fig5_2() -> None:
                "crec": "Crecimiento real trimestral (%)", "EMBI": "EMBI Argentina (puntos básicos)",
                "TCRM": "Tipo de cambio real multilateral (índice)"}
     fig = plt.figure(figsize=(7, 5.4))
-    gs = fig.add_gridspec(3, 2, height_ratios=[1, 1, 0.3], hspace=0.45)
+    gs = fig.add_gridspec(3, 2, height_ratios=[1, 1, 0.34], hspace=0.45)
     axs = [fig.add_subplot(gs[i, j]) for i in range(2) for j in range(2)]
     for ax, c in zip(axs, f24.ENDOG):
         ax.plot(Y.index, Y[c], color=AZUL, lw=0.9)
@@ -100,21 +110,28 @@ def fig5_2() -> None:
         ax.xaxis.set_major_locator(mdates.YearLocator(8))
         ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
         ax.tick_params(axis="x", labelsize=7.5)
+        if c == "TCRM":
+            ax.yaxis.set_major_formatter(_fmt_coma(1))
     # Franja de gobiernos (Menem es la categoria de referencia de las binarias presidenciales).
-    fin_ventana = Y.index.max() + pd.offsets.QuarterEnd(0)
     inicios = {"Menem": Y.index.min() - pd.offsets.QuarterEnd(1)}
     mandatos = {"Menem": (inicios["Menem"], pd.Timestamp(list(f24.MANDATOS.values())[0][0]) - pd.offsets.QuarterEnd(1))}
-    etiquetas = {"Menem": "Menem", "De_la_Rua": "De la Rúa", "Duhalde": "Duh.", "N_Kirchner": "N. Kirchner",
-                 "CF_Kirchner": "C. F. de Kirchner", "Macri": "Macri", "A_Fernandez": "A. Fernández", "Milei": "Milei"}
+    etiquetas = {"Menem": "Menem", "De_la_Rua": "De la\nRúa", "Duhalde": "Duh.", "N_Kirchner": "N.\nKirchner",
+                 "CF_Kirchner": "C. F. de Kirchner", "Macri": "Macri", "A_Fernandez": "A.\nFernández", "Milei": "Milei"}
+    tams = {"Menem": 4.4, "De_la_Rua": 4.4, "Duhalde": 3.6, "N_Kirchner": 4.8,
+            "CF_Kirchner": 5.0, "Macri": 5.0, "A_Fernandez": 4.6, "Milei": 5.0}
     for nombre, (ini, fin) in f24.MANDATOS.items():
         mandatos[nombre] = (pd.Timestamp(ini) - pd.offsets.QuarterEnd(1), pd.Timestamp(fin))
     axg = fig.add_subplot(gs[2, 0])
+    xmin, xmax = Y.index.min(), Y.index.max()
     for k, (nombre, (ini, fin)) in enumerate(mandatos.items()):
         axg.axvspan(ini, fin, color=(AZUL if k % 2 == 0 else GRIS), alpha=0.28, lw=0)
+        # Centrar en el tramo visible para que Menem no sobresalga por la izquierda.
+        vis_ini, vis_fin = max(ini, xmin), min(fin, xmax)
         # Las etiquetas alternan la altura para que no se pisen entre mandatos contiguos.
-        alto = 0.72 if k % 2 == 0 else 0.28
-        axg.text(ini + (fin - ini) / 2, alto, etiquetas[nombre], ha="center", va="center", fontsize=5.6)
-    axg.set_xlim(Y.index.min(), Y.index.max())
+        alto = 0.74 if k % 2 == 0 else 0.26
+        axg.text(vis_ini + (vis_fin - vis_ini) / 2, alto, etiquetas[nombre],
+                 ha="center", va="center", fontsize=tams[nombre], linespacing=0.92)
+    axg.set_xlim(xmin, xmax)
     axg.set_yticks([])
     axg.grid(False)
     for lado in ("left", "bottom"):
@@ -147,6 +164,7 @@ def fig6_1() -> None:
     punto = pd.read_csv(TABLAS / "fase24_federal_respuesta_fed.csv", index_col=0)
     titulos = {"pb_pib": "Resultado primario (pp del PIB)", "crec": "Crecimiento real (pp)",
                "EMBI": "EMBI (puntos básicos)", "TCRM": "TCRM (índice)"}
+    decimales = {"pb_pib": 2, "crec": 1, "EMBI": 0, "TCRM": 2}
     fig, axs = plt.subplots(2, 2, figsize=(7, 4.6), sharex=True)
     for ax, c in zip(axs.flat, f24.ENDOG):
         filas = [f"fed_{c}_h{h}" for h in punto.index]
@@ -155,8 +173,9 @@ def fig6_1() -> None:
         ax.plot(punto.index, punto[c], color=AZUL, lw=1.5, label="Estimación puntual")
         ax.axhline(0, color="black", lw=0.6)
         ax.set_title(titulos[c], fontsize=8)
+        ax.yaxis.set_major_formatter(_fmt_coma(decimales[c]))
     for ax in axs[1]:
-        ax.set_xlabel("Trimestres después del shock")
+        ax.set_xlabel(r"Trimestres después del $\mathit{shock}$")
     axs[0, 0].legend(fontsize=7)
     guardar(fig, "fig6_1_respuesta_fed.png")
 
@@ -202,7 +221,7 @@ def fig6_3() -> None:
 
 ESPECIFICACIONES = {
     "federal": "Principal", "consolidada": "Consolidada\ncon el BCRA", "federal_dom": "Tasas\nen pesos",
-    "federal_sin_retro": "Sin retro-\nalimentación", "federal_p3": "Tres\nrezagos", "federal_sin_default": "Sin shocks\n2001T4-2005T3",
+    "federal_sin_retro": "Sin retro-\nalimentación", "federal_p3": "Tres\nrezagos", "federal_sin_default": "Sin $\\mathit{shocks}$\n2001T4-2005T3",
     "federal_desde2004": "Datos\ndesde 2004", "federal_sin_presidenciales": "Sin binarias\npresidenciales", "federal_cr2595": "Escenario\nFMI 2025", "federal_kilian": "Corrección\nde Kilian",
 }
 
@@ -222,7 +241,7 @@ def fig6_5() -> None:
                     fmt="none", ecolor="black", capsize=3, elinewidth=0.8)
     ax.axhline(1, color=ROJO, lw=1.2, ls="--", label="FMI (2026), mediano plazo: 1%")
     ax.axhline(3, color=ROJO, lw=1.0, ls=":", label="FMI (2026), diez años: menos de 3%")
-    ax.set_xticks(x, [ESPECIFICACIONES[s] for s in specs] + ["Shocks a la\nmanera del FMI"], fontsize=6.6)
+    ax.set_xticks(x, [ESPECIFICACIONES[s] for s in specs] + ["$\\mathit{Shocks}$ a la\nmanera del FMI"], fontsize=6.6)
     ax.set_ylabel("Probabilidad de no estabilización (%)")
     ax.grid(axis="x", visible=False)
     ax.legend(fontsize=7, loc="lower center", ncol=2, bbox_to_anchor=(0.5, 1.0))
@@ -251,8 +270,8 @@ def fig7_1() -> None:
     a = pd.read_csv(TABLAS / "fase25_federal_fanchart.csv", index_col="anio")
     b = pd.read_csv(TABLAS / "fase25_federal_fmi_fanchart.csv", index_col="anio")
     fig, ax = plt.subplots(figsize=(7, 3.8))
-    ax.fill_between(b.index, b["p5"], b["p95"], color=GRIS, alpha=0.25, lw=0, label="Shocks a la manera del FMI, p5-p95")
-    ax.plot(b.index, b["p50"], color=GRIS, lw=1.4, ls="--", label="Shocks a la manera del FMI, mediana")
+    ax.fill_between(b.index, b["p5"], b["p95"], color=GRIS, alpha=0.25, lw=0, label=r"$\mathit{Shocks}$ a la manera del FMI, p5-p95")
+    ax.plot(b.index, b["p50"], color=GRIS, lw=1.4, ls="--", label=r"$\mathit{Shocks}$ a la manera del FMI, mediana")
     ax.fill_between(a.index, a["p5"], a["p95"], color=AZUL, alpha=0.35, lw=0, label="SVARX, p5-p95")
     ax.plot(a.index, a["p50"], color=AZUL, lw=1.6, label="SVARX, mediana")
     ax.set_ylabel("% del PIB")
@@ -271,7 +290,7 @@ def fig7_2() -> None:
         ax.axhline(d[c].mean(), color="black", lw=0.8, ls="--")
         ax.set_title(titulos[c], fontsize=8)
         ax.grid(axis="x", visible=False)
-    fig.text(0.5, 0.008, f"Línea punteada: media {d.index.min()}-{d.index.max()}. En rojo, 2002.", ha="center", fontsize=7)
+    fig.text(0.5, 0.008, f"Línea discontinua: media {d.index.min()}-{d.index.max()}. En rojo, 2002.", ha="center", fontsize=7)
     guardar(fig, "fig7_2_impulsores_historicos.png", rect=(0, 0.04, 1, 1))
 
 
@@ -300,6 +319,8 @@ def figA_1() -> None:
     a2.plot(t_obs.loc[:"2003-12-31"].index, t_obs.loc[:"2003-12-31"], color=AZUL, lw=1.8, label="TCRM del BCRA")
     a2.plot(t_bis.loc["1996":"2003-12-31"].index, t_bis.loc["1996":"2003-12-31"], color=ROJO, lw=1.2, ls="--",
             label="Encadenado con el tipo de cambio real efectivo del BIS")
+    a2.set_ylabel("Índice")
+    a2.yaxis.set_major_formatter(_fmt_coma(1))
     a2.set_title("TCRM: tramo empalmado 1996 y comparación 1997-2003", fontsize=8)
     a2.legend(fontsize=7, loc="upper left")
     guardar(fig, "figA_1_empalmes.png")

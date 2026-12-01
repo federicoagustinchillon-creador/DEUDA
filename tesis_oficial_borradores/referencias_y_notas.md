@@ -3,10 +3,11 @@
 - Adler, G., Djigbenou, M.-L., y Sosa, S. (2016). Global financial shocks and foreign asset repatriation: Do local investors play a stabilizing role? *Journal of International Money and Finance*, *60*, 8–28. https://doi.org/10.1016/j.jimonfin.2015.03.007
 - Adler, G., y Sosa, S. (2013). *External conditions and debt sustainability in Latin America* (IMF Working Paper No. 13/27). Fondo Monetario Internacional.
 - Alesina, A., y Tabellini, G. (1990). A positive theory of fiscal deficits and government debt. *The Review of Economic Studies*, *57*(3), 403–414. https://doi.org/10.2307/2298021
+- Ámbito Financiero. (s. f.). *Riesgo país: serie histórica diaria del índice EMBI de J.P. Morgan para Argentina* [Conjunto de datos].
 - Ando, S., Mishra, P., Patel, N., Peralta-Alva, A., y Presbitero, A. F. (2025). Fiscal consolidation and public debt. *Journal of Economic Dynamics and Control*, *170*, artículo 104998. https://doi.org/10.1016/j.jedc.2024.104998
 - Aruguete, E. (2021). Crisis de balanza de pagos y recuperación de la sostenibilidad de la deuda pública en la Argentina (2016-2020). *Revista Estado y Políticas Públicas*, (16), 101–123.
 - Bai, J., y Perron, P. (2003). Computation and analysis of multiple structural change models. *Journal of Applied Econometrics*, *18*(1), 1–22. https://doi.org/10.1002/jae.659
-- Banco Central de la República Argentina [BCRA]. (s. f.). *Balance del Banco Central, serie histórica* [Conjunto de datos]. https://www.bcra.gob.ar/Pdfs/PublicacionesEstadisticas/balbcrhis.xls
+- Banco Central de la República Argentina [BCRA]. (s. f.). *Balance del Banco Central (serie histórica), estadísticas monetarias (API v4.0) e Índice de Tipo de Cambio Real Multilateral (ITCRM)* [Conjuntos de datos]. https://www.bcra.gob.ar/Pdfs/PublicacionesEstadisticas/balbcrhis.xls
 - Banco Central de la República Argentina [BCRA]. (2025). *Informe monetario mensual, junio de 2025*. https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informe-monetario-mensual-jun-25.pdf
 - Banco Central de la República Argentina [BCRA]. (2026). *Informe monetario mensual, diciembre de 2025*. https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informe-monetario-mensual-dic-25.pdf
 - Bank for International Settlements [BIS]. (s. f.). *Effective exchange rate indices: Broad real effective exchange rate, Argentina* [M.R.B.AR; conjunto de datos]. https://data.bis.org/topics/EER
@@ -27,6 +28,7 @@
 - Cantamutto, F. J., Lobato, J., Rodríguez-Enríquez, C., y Féliz, M. (2024). Sustentabilidad de la deuda y derechos humanos desde la perspectiva de la sostenibilidad de la vida. En J. P. Bohoslavsky y M. L. Clérico (Eds.), *Deuda y derechos humanos: Claves desde el sistema interamericano* (pp. 170–195). EDULP.
 - Celasun, O., Debrun, X., y Ostry, J. D. (2006). *Primary surplus behavior and risks to fiscal sustainability in emerging market countries: A "fan-chart" approach* (IMF Working Paper No. 06/67). Fondo Monetario Internacional. https://doi.org/10.5089/9781451863277.001
 - Cetrángolo, O., Damill, M., Frenkel, R., y Jiménez, J. P. (1997). *La sostenibilidad de la política fiscal en América Latina: El caso argentino* (Documento de Trabajo R-315). Banco Interamericano de Desarrollo, Red de Centros de Investigación. https://doi.org/10.18235/0011989
+- Chicago Board Options Exchange [CBOE]. (s. f.). *CBOE Volatility Index (VIX)* [VIX; conjunto de datos]. Yahoo Finance.
 - Christiano, L. J., Eichenbaum, M., y Evans, C. L. (1999). Monetary policy shocks: What have we learned and to what end? En J. B. Taylor y M. Woodford (Eds.), *Handbook of Macroeconomics* (Vol. 1A, pp. 65–148). Elsevier. https://doi.org/10.1016/S1574-0048(99)01005-8
 - Comín Comín, F. (2014). *Historia económica mundial: De los orígenes a la actualidad*. Alianza Editorial.
 - Cushman, D. O., y Zha, T. (1997). Identifying monetary policy in a small open economy under flexible exchange rates. *Journal of Monetary Economics*, *39*(3), 433–448. https://doi.org/10.1016/S0304-3932(97)00029-9
@@ -57,10 +59,9 @@
 - Hobijn, B., Franses, P. H., y Ooms, M. (2004). Generalizations of the KPSS-test for stationarity. *Statistica Neerlandica*, *58*(4), 483–502. https://doi.org/10.1111/j.1467-9574.2004.00272.x
 - Hodrick, R. J., y Prescott, E. C. (1997). Postwar U.S. business cycles: An empirical investigation. *Journal of Money, Credit and Banking*, *29*(1), 1–16. https://doi.org/10.2307/2953682
 - Hosking, J. R. M. (1980). The multivariate portmanteau statistic. *Journal of the American Statistical Association*, *75*(371), 602–608. https://doi.org/10.1080/01621459.1980.10477520
+- Instituto Nacional de Estadística y Censos [INDEC]. (s. f.). *Cuentas nacionales: Oferta y demanda globales, PIB a precios corrientes y constantes (bases 1993 y 2004)* [Conjunto de datos]. API de Series de Tiempo, datos.gob.ar. https://apis.datos.gob.ar/series/
 - Ivanov, V., y Kilian, L. (2005). A practitioner's guide to lag order selection for VAR impulse response analysis. *Studies in Nonlinear Dynamics and Econometrics*, *9*(1), artículo 2. https://doi.org/10.2202/1558-3708.1219
 - Jarque, C. M., y Bera, A. K. (1987). A test for normality of observations and regression residuals. *International Statistical Review*, *55*(2), 163–172. https://doi.org/10.2307/1403192
-- Johansen, S. (1991). Estimation and hypothesis testing of cointegration vectors in Gaussian vector autoregressive models. *Econometrica*, *59*(6), 1551–1580. https://doi.org/10.2307/2938278
-- Johansen, S., Mosconi, R., y Nielsen, B. (2000). Cointegration analysis in the presence of structural breaks in the deterministic trend. *The Econometrics Journal*, *3*(2), 216–249. https://doi.org/10.1111/1368-423X.00047
 - Kalemli-Özcan, Ş. (2019). *U.S. monetary policy and international risk spillovers* (NBER Working Paper No. 26297). National Bureau of Economic Research. https://doi.org/10.3386/w26297
 - Kaminsky, G., Lizondo, S., y Reinhart, C. M. (1998). Leading indicators of currency crises. *IMF Staff Papers*, *45*(1), 1–48. https://doi.org/10.2307/3867328
 - Kilian, L. (1998). Small-sample confidence intervals for impulse response functions. *The Review of Economics and Statistics*, *80*(2), 218–230. https://doi.org/10.1162/003465398557465
@@ -71,6 +72,7 @@
 - Lütkepohl, H. (2005). *New introduction to multiple time series analysis*. Springer.
 - Medeiros, J. (2012). *Stochastic debt simulation using VAR models and a panel fiscal reaction function: Results for a selected number of countries* (European Economy Economic Papers No. 459). Comisión Europea. https://doi.org/10.2765/26084
 - Mendoza, E. G., y Oviedo, P. M. (2009). Public debt, fiscal solvency and macroeconomic uncertainty in Latin America: The cases of Brazil, Colombia, Costa Rica and Mexico. *Economía Mexicana. Nueva Época*, *18*(2), 133–177.
+- Ministerio de Economía de la Nación [MECON]. (s. f.). *Esquema ahorro-inversión-financiamiento del Sector Público Nacional, base caja* [Dataset 379; conjunto de datos]. Secretaría de Hacienda; API de Series de Tiempo, datos.gob.ar. https://apis.datos.gob.ar/series/
 - Neumeyer, P. A., y Perri, F. (2005). Business cycles in emerging economies: The role of interest rates. *Journal of Monetary Economics*, *52*(2), 345–380. https://doi.org/10.1016/j.jmoneco.2004.04.011
 - Oficina de Presupuesto del Congreso [OPC]. (2026). *Operaciones de deuda pública, julio 2026*.
 - Perron, P. (1989). The great crash, the oil price shock, and the unit root hypothesis. *Econometrica*, *57*(6), 1361–1401. https://doi.org/10.2307/1913712

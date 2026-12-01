@@ -45,10 +45,11 @@ CAPITULOS: dict[str, str] = {
 
 
 def _limpiar(md: str) -> str:
-    """Quita la numeracion manual de los titulos y la ruta de las figuras."""
+    """Quita la numeracion manual de los titulos, separadores sueltos y la ruta de las figuras."""
     md = re.sub(r"^(#{1,6})\s+\d+(?:\.\d+)*\.?\s+", r"\1 ", md, flags=re.M)
     md = re.sub(r"^(#{1,6})\s+[A-Z]\.\d+\s+", r"\1 ", md, flags=re.M)  # A.1, A.2 del apendice
     md = re.sub(r"!\[Figura [A-Z0-9]+\.\d+\.\s*", "![", md)  # LaTeX numera la figura (6.2, A.1)
+    md = re.sub(r"^\s*---\s*$", "", md, flags=re.M)  # quita separadores horizontales sueltos
     return md.replace("../tesis/figuras/", "")
 
 
@@ -77,7 +78,7 @@ def _epigrafe_corto(tex: str) -> str:
             nivel += {"{": 1, "}": -1}.get(tex[j], 0)
             j += 1
         cuerpo = tex[k + len("\\caption{"): j - 1]
-        corto = re.split(r"(?<=[A-Za-záéíóú0-9)}])\.\s+", cuerpo, maxsplit=1)[0].rstrip(".")
+        corto = re.split(r"(?<=[A-Za-zÁÉÍÓÚáéíóúñÑ0-9)}])\.\s+", cuerpo, maxsplit=1)[0].rstrip(".")
         corto = re.sub(r"\s+", " ", corto)
         salida.append(tex[i:k] + f"\\caption[{corto}]{{{cuerpo}}}")
         i = j
@@ -95,8 +96,8 @@ def _indice_tablas(tex: str) -> str:
             j += 1
         titulo = re.sub(r"\s+", " ", tex[k + len("\\textbf{"): j - 1]).strip()
         # \Needspace (con mayuscula) evita que el titulo quede al pie de una pagina y la tabla en la siguiente;
-        # con \needspace, longtable repite el encabezado de la tabla encima del titulo.
-        salida.append(tex[i:k] + f"\\Needspace{{8\\baselineskip}}\\addcontentsline{{lot}}{{table}}{{{titulo}}}" + tex[k:j])
+        # \phantomsection ancla el hipervinculo del indice exactamente en la tabla.
+        salida.append(tex[i:k] + f"\\Needspace{{8\\baselineskip}}\\phantomsection\\addcontentsline{{lot}}{{table}}{{{titulo}}}" + tex[k:j])
         i = j
     return "".join(salida) + tex[i:]
 
@@ -143,7 +144,7 @@ def generar() -> list[Path]:
     escritos.append(CAPS / "00_abstract_en.tex")
 
     refs = (BASE / "referencias_y_notas.md").read_text(encoding="utf-8")
-    refs = refs[: refs.index("# Notas para el grupo")]
+    refs = refs[: refs.index("# Notas para el grupo")].rstrip().rstrip("-").rstrip()
     refs = re.sub(r"^# Referencias\s*\n", "", refs)
     tex = _pandoc(refs, cursiva=False).replace("\\begin{itemize}", "\\begin{itemize}[label={},leftmargin=1.27cm,itemindent=-1.27cm,itemsep=0.6\\baselineskip]")
     (CAPS / "10_referencias.tex").write_text(tex, encoding="utf-8")

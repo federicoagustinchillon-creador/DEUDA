@@ -87,13 +87,13 @@ El EMBI de 1996T1-1998T3 y el TCRM de 1996 no tienen dato publicado y se reconst
 
 ### Especificación y estimación
 
-Las fechas de los quiebres se estiman sobre la serie de deuda y se toman como conocidas; solo mueven el nivel de las ecuaciones, y el régimen posterior a 2024 casi no está en la muestra. El de 2001T4 lo reemplazan las binarias presidenciales, y los quiebres se recalculan al reestimar con otra muestra.
+Las fechas de los quiebres se estiman sobre la serie de deuda y se toman como conocidas; solo mueven el nivel de las ecuaciones, y el régimen posterior a 2024 casi no está en la muestra. El de 2001T4 lo reemplazan las binarias presidenciales, y los quiebres se recalculan al cambiar de perímetro de deuda.
 
 La binaria de la administración Milei se apoya en nueve trimestres (2023T4-2025T4), de modo que su efecto sobre el nivel de cada ecuación se estima con muy pocas observaciones, y las siete binarias consumen grados de libertad en las cuatro ecuaciones. Como la simulación se hace en desvíos respecto del escenario base, no alteran la proyección 2026-2035, pero su precisión es limitada. Las binarias absorben diferencias de nivel entre gobiernos y no diferencias en la reacción fiscal, que exigirían más observaciones por mandato. La especificación sin binarias presidenciales se informa en la sección 6.6; sus resultados no alteran la condición (i) de H1a ni el veredicto de H1b con cada métrica, pero reducen a la mitad el efecto de la senda de la FED, cuya magnitud depende entonces de esa especificación.
 
 Las variables entran en niveles aunque el resultado primario y el nivel de la tasa de la FED parezcan tener raíz unitaria y las demás no se clasifiquen con claridad (Apéndice, sección A.3). Con variables en diferencias, H1b y la condición (i) de H1a no cambian, pero la condición (ii) de H1a y el efecto de la FED sí (Tabla 6.7), la primera porque está muy cerca del umbral del 1% y el segundo porque la diferenciación elimina la persistencia de los niveles. La especificación en niveles pronostica mejor, pero esos dos resultados dependen de ella.
 
-El criterio de Schwarz elige un rezago, pero con ese orden hay autocorrelación en los residuos; se adopta el orden de dos rezagos, el estable de mayor p-valor del Portmanteau (0,031), que sigue por debajo del 5%. Los resultados con tres rezagos están en la Tabla 6.6, y con uno y con tres, en el Apéndice A.10, y no cambian la condición (i) de H1a ni el veredicto de H1b con cada métrica.
+El criterio de Schwarz elige un rezago, pero con ese orden hay autocorrelación en los residuos; como ningún orden estable elimina la autocorrelación al 5%, se adopta el orden del criterio de Hannan-Quinn, que es dos (Portmanteau, p = 0,031). Los resultados con tres rezagos están en la Tabla 6.6, y con uno y con tres, en el Apéndice A.10, y no cambian la condición (i) de H1a ni el veredicto de H1b con cada métrica.
 
 La media de la deuda en 2035 es sensible a trayectorias explosivas en una parte de las réplicas (más de un tercio en la consolidada y 32 de 1.000 con los datos desde 2004), y por eso las conclusiones se apoyan sobre todo en las probabilidades.
 
