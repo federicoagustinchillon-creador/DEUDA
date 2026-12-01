@@ -48,7 +48,7 @@
 - Fondo Monetario Internacional [FMI]. (2024). *Argentina: Eighth review under the extended arrangement under the Extended Fund Facility, requests for modification of performance criteria, waivers of nonobservance of performance criteria, and financing assurances review* (IMF Country Report No. 24/167). https://doi.org/10.5089/9798400278860.002
 - Fondo Monetario Internacional [FMI]. (2025). *Argentina: Request for an extended arrangement under the Extended Fund Facility* (IMF Country Report No. 25/95). https://doi.org/10.5089/9798229009188.002
 - Fondo Monetario Internacional [FMI]. (2026). *Argentina: 2026 Article IV consultation, second review under the extended arrangement under the Extended Fund Facility, requests for a waiver of nonobservance of a performance criterion, modification of performance criteria, and financing assurances review* (IMF Country Report No. 26/105). https://doi.org/10.5089/9798229046831.002
-- Fondo Monetario Internacional [FMI] y Mecanismo Europeo de Estabilidad [ESM]. (2023, 30 de noviembre). *The stochastic debt fanchart in the IMF's Sovereign Risk and Debt Sustainability Framework for MACs* [Presentación].
+- Fondo Monetario Internacional [FMI] y Mecanismo Europeo de Estabilidad [ESM]. (2023, 30 de noviembre). *The stochastic debt fanchart in the IMF's Sovereign Risk and Debt Sustainability Framework for MACs* [Presentación]. Mecanismo Europeo de Estabilidad, Luxemburgo.
 - Ghosh, A. R., Kim, J. I., Mendoza, E. G., Ostry, J. D., y Qureshi, M. S. (2013). Fiscal fatigue, fiscal space and debt sustainability in advanced economies. *The Economic Journal*, *123*(566), F4–F30. https://doi.org/10.1111/ecoj.12010
 - Girouard, N., y André, C. (2005). *Measuring cyclically-adjusted budget balances for OECD countries* (OECD Economics Department Working Papers No. 434). OECD Publishing. https://doi.org/10.1787/787626008442
 - González Jaramillo, M. J., y Hernández, J. M. (2023). *Public debt sustainability and fiscal reaction functions in Latin America and the Caribbean* (IDB Discussion Paper IDB-DP-988). Banco Interamericano de Desarrollo. https://doi.org/10.18235/0004701
@@ -74,7 +74,7 @@
 - Mendoza, E. G., y Oviedo, P. M. (2009). Public debt, fiscal solvency and macroeconomic uncertainty in Latin America: The cases of Brazil, Colombia, Costa Rica and Mexico. *Economía Mexicana. Nueva Época*, *18*(2), 133–177.
 - Ministerio de Economía de la Nación [MECON]. (s. f.). *Esquema ahorro-inversión-financiamiento del Sector Público Nacional, base caja* [Dataset 379; conjunto de datos]. Secretaría de Hacienda; API de Series de Tiempo, datos.gob.ar. https://apis.datos.gob.ar/series/
 - Neumeyer, P. A., y Perri, F. (2005). Business cycles in emerging economies: The role of interest rates. *Journal of Monetary Economics*, *52*(2), 345–380. https://doi.org/10.1016/j.jmoneco.2004.04.011
-- Oficina de Presupuesto del Congreso [OPC]. (2026). *Operaciones de deuda pública, julio 2026*.
+- Oficina de Presupuesto del Congreso [OPC]. (2026). *Operaciones de deuda pública, julio 2026*. https://www.opc.gob.ar/deuda-publica/
 - Perron, P. (1989). The great crash, the oil price shock, and the unit root hypothesis. *Econometrica*, *57*(6), 1361–1401. https://doi.org/10.2307/1913712
 - Pesaran, M. H., y Smith, R. (1995). Estimating long-run relationships from dynamic heterogeneous panels. *Journal of Econometrics*, *68*(1), 79–113. https://doi.org/10.1016/0304-4076(94)01644-F
 - Porto, A. (2020). *Evolución del sector público argentino en el largo plazo* (Documento de Trabajo N.° 36). CEFIP, Universidad Nacional de La Plata. https://www.mfp.econo.unlp.edu.ar/wp-content/uploads/2020/06/DocTrab36.pdf
@@ -90,7 +90,7 @@
 - Sanches, P. (2019). *Análisis de la sostenibilidad de la deuda soberana argentina. 2019-2023* [Tesis de maestría]. Universidad Torcuato Di Tella.
 - Sargent, T. J., y Wallace, N. (1981). Some unpleasant monetarist arithmetic. *Federal Reserve Bank of Minneapolis Quarterly Review*, *5*(3), 1–17.
 - Schwert, G. W. (1989). Tests for unit roots: A Monte Carlo investigation. *Journal of Business & Economic Statistics*, *7*(2), 147–159. https://doi.org/10.1080/07350015.1989.10509723
-- Secretaría de Finanzas. (2025a). *Informe de deuda pública al 31/12/2025* [Conjunto de datos]. Ministerio de Economía de la Nación.
+- Secretaría de Finanzas. (2025a). *Informe de deuda pública al 31/12/2025* [Conjunto de datos]. Ministerio de Economía de la Nación. https://www.argentina.gob.ar/economia/finanzas/datos-trimestrales-de-la-deuda
 - Secretaría de Finanzas. (2025b, 10 de diciembre). *Resultado de licitación del Bono del Tesoro Nacional en dólares estadounidenses 6,50% con vencimiento 30 de noviembre de 2029* [Comunicado]. Ministerio de Economía de la Nación. https://www.argentina.gob.ar/noticias/resultado-de-licitacion-del-bono-del-tesoro-nacional-en-dolares-estadounidenses-650-con
 - Sims, C. A. (1980). Macroeconomics and reality. *Econometrica*, *48*(1), 1–48. https://doi.org/10.2307/1912017
 - Sims, C. A., Stock, J. H., y Watson, M. W. (1990). Inference in linear time series models with some unit roots. *Econometrica*, *58*(1), 113–144. https://doi.org/10.2307/2938337

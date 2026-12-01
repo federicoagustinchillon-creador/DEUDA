@@ -101,10 +101,10 @@ Con una sola serie trimestral de treinta años, los efectos de la FED y de la re
 
 ### Métrica de no estabilización
 
-El FMI no publica el cálculo con que obtiene su probabilidad de no estabilización. La tesis sigue el recuadro 3 de su guía (FMI, 2022), con los impulsores del escenario en el año final más el desvío promedio de la trayectoria; la lectura literal, que promedia también el escenario, da probabilidades aún menores (0,0% en 2031 y 0,9% en 2035). Las dos llevan al mismo veredicto sobre H1b.
+El FMI no publica el cálculo con que obtiene su probabilidad de no estabilización. La tesis sigue el recuadro 3 de su guía (FMI, 2022), con los impulsores del escenario en el año final más el desvío promedio de la trayectoria; la lectura literal, que promedia también $i$, $g$, $\pi$ y el resultado primario del escenario manteniendo $ri_T$ del año final, da probabilidades aún menores (0,0% en 2031 y 0,9% en 2035), en parte porque la inflación promedio de los primeros años supera a la inflación relativa del año final. Las dos llevan al mismo veredicto sobre H1b.
 
 ### Extensión consolidada y *shock* de la FED
 
 La extensión consolidada usa el escenario del FMI construido para la deuda federal bruta, con el ajuste *stock*-flujo y la inflación relativa escalados, y su serie histórica no descuenta los títulos en poder del FGS. Se estima desde 2002, con una muestra efectiva más corta que la de la especificación principal (el Apéndice, sección A.4, da el número de observaciones y el orden del VAR, que se selecciona de nuevo para esa muestra). Las dos estimaciones no cubren el mismo período, de modo que sus diferencias mezclan el perímetro de la deuda con la muestra.
 
-El *shock* de la FED es la variación observada de la tasa y no un *shock* monetario identificado con datos de alta frecuencia.
+El *shock* de la FED es la variación observada de la tasa y no un *shock* monetario identificado con datos de alta frecuencia; además, en la identidad anual el desvío de su nivel se toma al cuarto trimestre de cada año, lo que concentra el costo directo en el primer año de la senda de 2022-2025.
