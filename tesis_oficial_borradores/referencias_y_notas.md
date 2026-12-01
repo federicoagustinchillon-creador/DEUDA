@@ -18,16 +18,16 @@
 - Bohn, H. (2005). *The sustainability of fiscal policy in the United States* (CESifo Working Paper No. 1446). CESifo.
 - Bohn, H. (2007). Are stationarity and cointegration restrictions really necessary for the intertemporal budget constraint? *Journal of Monetary Economics*, *54*(7), 1837–1847. https://doi.org/10.1016/j.jmoneco.2006.12.012
 - Bohoslavsky, J. P., y Cantamutto, F. J. (2024). Deuda pública y desarrollo (no)sustentable en Argentina. Una visión crítica sobre la especialización productiva. *FACES*, *30*(62), artículo 0347. https://doi.org/10.67341/03284050-46
-- Bouabdallah, O., Checherita-Westphal, C., Warmedinger, T., de Stefani, R., Drudi, F., Setzer, R., y Westphal, A. (2017). *Debt sustainability analysis for euro area sovereigns: A methodological framework* (ECB Occasional Paper No. 185). Banco Central Europeo. https://ecb.europa.eu/pub/pdf/scpops/ecbop185.bg.pdf
+- Bouabdallah, O., Checherita-Westphal, C., Warmedinger, T., de Stefani, R., Drudi, F., Setzer, R., y Westphal, A. (2017). *Debt sustainability analysis for euro area sovereigns: A methodological framework* (ECB Occasional Paper No. 185). Banco Central Europeo. https://www.ecb.europa.eu/pub/pdf/scpops/ecbop185.en.pdf
 - Braun, O., y Joy, L. (1968). A model of economic stagnation: A case study of the Argentine economy. *The Economic Journal*, *78*(312), 868–887. https://doi.org/10.2307/2229183
 - Brüggemann, R., Jentsch, C., y Trenkler, C. (2016). Inference in VARs with conditional heteroskedasticity of unknown form. *Journal of Econometrics*, *191*(1), 69–85. https://doi.org/10.1016/j.jeconom.2015.10.004
 - Calvo, G. A., Izquierdo, A., y Talvi, E. (2003). *Sudden stops, the real exchange rate, and fiscal sustainability: Argentina's lessons* (NBER Working Paper No. 9828). National Bureau of Economic Research. https://doi.org/10.3386/w9828
 - Canova, F. (2005). The transmission of US shocks to Latin America. *Journal of Applied Econometrics*, *20*(2), 229–251. https://doi.org/10.1002/jae.837
 - Cantamutto, F. J., y Féliz, M. (2021). Argentina entre la sostenibilidad de la deuda y la vida. *Revista Nuestramérica*, *9*(17), e6167845. https://doi.org/10.5281/zenodo.6167845
-- Cantamutto, F. J., Lobato, J., Rodríguez-Enríquez, C., y Féliz, M. (2024). Sustentabilidad de la deuda y derechos humanos desde la perspectiva de la sostenibilidad de la vida. En J. P. Bohoslavsky y M. L. Clérico (Eds.), *Deuda y derechos humanos: Claves desde el sistema interamericano* (pp. 170-195). EDULP.
+- Cantamutto, F. J., Lobato, J., Rodríguez-Enríquez, C., y Féliz, M. (2024). Sustentabilidad de la deuda y derechos humanos desde la perspectiva de la sostenibilidad de la vida. En J. P. Bohoslavsky y M. L. Clérico (Eds.), *Deuda y derechos humanos: Claves desde el sistema interamericano* (pp. 170–195). EDULP.
 - Celasun, O., Debrun, X., y Ostry, J. D. (2006). *Primary surplus behavior and risks to fiscal sustainability in emerging market countries: A "fan-chart" approach* (IMF Working Paper No. 06/67). Fondo Monetario Internacional. https://doi.org/10.5089/9781451863277.001
 - Cetrángolo, O., Damill, M., Frenkel, R., y Jiménez, J. P. (1997). *La sostenibilidad de la política fiscal en América Latina: El caso argentino* (Documento de Trabajo R-315). Banco Interamericano de Desarrollo, Red de Centros de Investigación. https://doi.org/10.18235/0011989
-- Christiano, L. J., Eichenbaum, M., y Evans, C. L. (1999). Monetary policy shocks: What have we learned and to what end? En J. B. Taylor y M. Woodford (Eds.), *Handbook of Macroeconomics* (Vol. 1A, pp. 65-148). Elsevier. https://doi.org/10.1016/S1574-0048(99)01005-8
+- Christiano, L. J., Eichenbaum, M., y Evans, C. L. (1999). Monetary policy shocks: What have we learned and to what end? En J. B. Taylor y M. Woodford (Eds.), *Handbook of Macroeconomics* (Vol. 1A, pp. 65–148). Elsevier. https://doi.org/10.1016/S1574-0048(99)01005-8
 - Comín Comín, F. (2014). *Historia económica mundial: De los orígenes a la actualidad*. Alianza Editorial.
 - Cushman, D. O., y Zha, T. (1997). Identifying monetary policy in a small open economy under flexible exchange rates. *Journal of Monetary Economics*, *39*(3), 433–448. https://doi.org/10.1016/S0304-3932(97)00029-9
 - Damill, M., Frenkel, R., y Rapetti, M. (2015). Macroeconomic policy in Argentina during 2002-2013. *Comparative Economic Studies*, *57*(3), 369–400. https://doi.org/10.1057/ces.2015.3
@@ -46,8 +46,8 @@
 - Fondo Monetario Internacional [FMI]. (2024). *Argentina: Eighth review under the extended arrangement under the Extended Fund Facility, requests for modification of performance criteria, waivers of nonobservance of performance criteria, and financing assurances review* (IMF Country Report No. 24/167). https://doi.org/10.5089/9798400278860.002
 - Fondo Monetario Internacional [FMI]. (2025). *Argentina: Request for an extended arrangement under the Extended Fund Facility* (IMF Country Report No. 25/95). https://doi.org/10.5089/9798229009188.002
 - Fondo Monetario Internacional [FMI]. (2026). *Argentina: 2026 Article IV consultation, second review under the extended arrangement under the Extended Fund Facility, requests for a waiver of nonobservance of a performance criterion, modification of performance criteria, and financing assurances review* (IMF Country Report No. 26/105). https://doi.org/10.5089/9798229046831.002
-- Fondo Monetario Internacional [FMI] y Mecanismo Europeo de Estabilidad [ESM]. (2023). *The stochastic debt fanchart in the IMF's Sovereign Risk and Debt Sustainability Framework for MACs* [Presentación, 30 de noviembre de 2023].
-- Ghosh, A. R., Kim, J. I., Mendoza, E. G., Ostry, J. D., y Qureshi, M. S. (2013). Fiscal fatigue, fiscal space and debt sustainability in advanced economies. *The Economic Journal*, *123*(566), F4-F30. https://doi.org/10.1111/ecoj.12010
+- Fondo Monetario Internacional [FMI] y Mecanismo Europeo de Estabilidad [ESM]. (2023, 30 de noviembre). *The stochastic debt fanchart in the IMF's Sovereign Risk and Debt Sustainability Framework for MACs* [Presentación].
+- Ghosh, A. R., Kim, J. I., Mendoza, E. G., Ostry, J. D., y Qureshi, M. S. (2013). Fiscal fatigue, fiscal space and debt sustainability in advanced economies. *The Economic Journal*, *123*(566), F4–F30. https://doi.org/10.1111/ecoj.12010
 - Girouard, N., y André, C. (2005). *Measuring cyclically-adjusted budget balances for OECD countries* (OECD Economics Department Working Papers No. 434). OECD Publishing. https://doi.org/10.1787/787626008442
 - González Jaramillo, M. J., y Hernández, J. M. (2023). *Public debt sustainability and fiscal reaction functions in Latin America and the Caribbean* (IDB Discussion Paper IDB-DP-988). Banco Interamericano de Desarrollo. https://doi.org/10.18235/0004701
 - Hakkio, C. S., y Rush, M. (1991). Is the budget deficit "too large?" *Economic Inquiry*, *29*(3), 429–445. https://doi.org/10.1111/j.1465-7295.1991.tb00837.x
@@ -63,8 +63,8 @@
 - Johansen, S., Mosconi, R., y Nielsen, B. (2000). Cointegration analysis in the presence of structural breaks in the deterministic trend. *The Econometrics Journal*, *3*(2), 216–249. https://doi.org/10.1111/1368-423X.00047
 - Kalemli-Özcan, Ş. (2019). *U.S. monetary policy and international risk spillovers* (NBER Working Paper No. 26297). National Bureau of Economic Research. https://doi.org/10.3386/w26297
 - Kaminsky, G., Lizondo, S., y Reinhart, C. M. (1998). Leading indicators of currency crises. *IMF Staff Papers*, *45*(1), 1–48. https://doi.org/10.2307/3867328
-- Kilian, L. (1998). Small-sample confidence intervals for impulse response functions. *Review of Economics and Statistics*, *80*(2), 218–230. https://doi.org/10.1162/003465398557465
-- Kwiatkowski, D., Phillips, P. C. B., Schmidt, P., y Shin, Y. (1992). Testing the null hypothesis of stationarity against the alternative of a unit root. *Journal of Econometrics*, *54*(1-3), 159–178. https://doi.org/10.1016/0304-4076(92)90104-Y
+- Kilian, L. (1998). Small-sample confidence intervals for impulse response functions. *The Review of Economics and Statistics*, *80*(2), 218–230. https://doi.org/10.1162/003465398557465
+- Kwiatkowski, D., Phillips, P. C. B., Schmidt, P., y Shin, Y. (1992). Testing the null hypothesis of stationarity against the alternative of a unit root. *Journal of Econometrics*, *54*(1–3), 159–178. https://doi.org/10.1016/0304-4076(92)90104-Y
 - Leeper, E. M. (1991). Equilibria under "active" and "passive" monetary and fiscal policies. *Journal of Monetary Economics*, *27*(1), 129–147. https://doi.org/10.1016/0304-3932(91)90007-B
 - Levy Yeyati, E., y Sturzenegger, F. (2023). A balance-sheet approach to fiscal sustainability. *Fiscal Studies*, *44*(1), 61–84. https://doi.org/10.1111/1475-5890.12319
 - Ley 27.612 de Fortalecimiento de la Sostenibilidad de la Deuda Pública. (2021, 3 de marzo). Boletín Oficial de la República Argentina.
@@ -96,8 +96,8 @@
 - Trehan, B., y Walsh, C. E. (1991). Testing intertemporal budget constraints: Theory and applications to U.S. federal budget and current account deficits. *Journal of Money, Credit and Banking*, *23*(2), 206–223. https://doi.org/10.2307/1992777
 - Uribe, M., y Yue, V. Z. (2006). Country spreads and emerging countries: Who drives whom? *Journal of International Economics*, *69*(1), 6–36. https://doi.org/10.1016/j.jinteco.2005.04.003
 - Wijayanti, R., y Rachmanira, S. (2020). Early warning system for government debt crisis in developing countries. *Journal of Central Banking Theory and Practice*, *9*(número especial 1), 103–124. https://doi.org/10.2478/jcbtp-2020-0025
-- Wu, J. C., y Xia, F. D. (2016). Measuring the macroeconomic impact of monetary policy at the zero lower bound. *Journal of Money, Credit and Banking*, *48*(2-3), 253–291. https://doi.org/10.1111/jmcb.12300
-- Zivot, E., y Andrews, D. W. K. (1992). Further evidence on the great crash, the oil-price shock, and the unit-root hypothesis. *Journal of Business and Economic Statistics*, *10*(3), 251–270. https://doi.org/10.1080/07350015.1992.10509904
+- Wu, J. C., y Xia, F. D. (2016). Measuring the macroeconomic impact of monetary policy at the zero lower bound. *Journal of Money, Credit and Banking*, *48*(2–3), 253–291. https://doi.org/10.1111/jmcb.12300
+- Zivot, E., y Andrews, D. W. K. (1992). Further evidence on the great crash, the oil-price shock, and the unit-root hypothesis. *Journal of Business & Economic Statistics*, *10*(3), 251–270. https://doi.org/10.1080/07350015.1992.10509904
 
 ---
 

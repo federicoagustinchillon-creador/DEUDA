@@ -19,11 +19,12 @@ del modelo.
 
 \Needspace{8\baselineskip}\addcontentsline{lot}{table}{Tabla 5.1. Series del modelo: rol, fuente y construcción}\textbf{Tabla 5.1. Series del modelo: rol, fuente y construcción}
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2020}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.1717}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.3232}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.3030}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2020}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1717}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3232}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3030}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Variable
@@ -51,10 +52,10 @@ Suma mensual por trimestre, anualizada; sin rentas de la propiedad
 Crecimiento real & Endógena & INDEC, PIB a precios constantes &
 Variación logarítmica trimestral; 1996-2003 en base 1993 empalmada a
 base 2004 \\
-Riesgo país: diferencial del índice EMBI de J.P. Morgan para Argentina
-(EMBI), en puntos básicos & Endógena & J.P. Morgan, serie diaria
-publicada por Ámbito Financiero desde el 11 de diciembre de 1998 &
-Promedio trimestral; 1996T1-1998T3 empalmado con la tasa de préstamos
+Riesgo país: diferencial del EMBI de J.P. Morgan para Argentina (EMBI),
+en puntos básicos & Endógena & J.P. Morgan, serie diaria publicada por
+Ámbito Financiero desde el 11 de diciembre de 1998 & Promedio
+trimestral; 1996T1-1998T3 empalmado con la tasa de préstamos
 interfinancieros en dólares del BCRA menos la tasa de fondos federales
 (sección 5.4) \\
 Tipo de cambio real multilateral (TCRM) & Endógena & BCRA, desde enero
@@ -69,6 +70,7 @@ serie en 2009T1, 2016T1, 2020T2 y 2022T1 (sección 5.4) \\
 VIX & Exógena & Índice VIX de la \emph{Chicago Board Options Exchange}
 (CBOE), descargado de Yahoo Finance & Promedio trimestral \\
 \end{longtable}
+}
 
 Fuente: elaboración propia.
 
@@ -107,23 +109,23 @@ consolidada con el BCRA, solo consolida al Tesoro con el BCRA y no
 descuenta la deuda del Tesoro en poder del FGS, por lo que no equivale a
 la deuda consolidada del FMI (sección 5.6):
 
-D = B − T + L − DEP
+\[D = B - T + L - DEP\]
 
-donde B es la deuda federal bruta; T, la deuda del Tesoro en poder del
-BCRA (adelantos transitorios, títulos en pesos y Letras
-Intransferibles); L, los pasivos remunerados del BCRA (LEBAC y NOBAC,
-LELIQ y Notas de Liquidez {[}NOTALIQ{]}, posición neta de pases y letras
-en moneda extranjera), y DEP, los depósitos del Tesoro en el BCRA. Las
-Letras Intransferibles se valúan al valor nominal que publica el MECON,
-el mismo criterio de la deuda bruta, y no al valor contable del balance
-del BCRA (Banco Central de la República Argentina, s. f.); antes de
-2006, cuando no existían, rige el valor contable.
+donde \(B\) es la deuda federal bruta; \(T\), la deuda del Tesoro en
+poder del BCRA (adelantos transitorios, títulos en pesos y Letras
+Intransferibles); \(L\), los pasivos remunerados del BCRA (LEBAC y
+NOBAC, LELIQ y Notas de Liquidez {[}NOTALIQ{]}, posición neta de pases y
+letras en moneda extranjera), y \(DEP\), los depósitos del Tesoro en el
+BCRA. Las Letras Intransferibles se valúan al valor nominal que publica
+el MECON, el mismo criterio de la deuda bruta, y no al valor contable
+del balance del BCRA (BCRA, s. f.); antes de 2006, cuando no existían,
+rige el valor contable.
 
 \begin{figure}
 \centering
-\includegraphics{fig5_1_deuda_1996_2025.png}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Deuda federal bruta y deuda consolidada con el BCRA en 1996-2025 (\% del PIB de los últimos cuatro trimestres). Los rombos son las cifras del FMI a diciembre de 2023, 2024 y 2025 (Tabla 5.2). Fuente: elaboración propia con datos del MECON, el BCRA y el INDEC; FMI (2026, anexo II, cuadro 2).}]{fig5_1_deuda_1996_2025.png}}
 \caption[Deuda federal bruta y deuda consolidada con el BCRA en 1996-2025 (\% del PIB de los últimos cuatro trimestres)]{Deuda federal bruta y deuda consolidada con el BCRA en
-1996-2025 (\% del PIB de los últimos cuatro trimestres). Los puntos son
+1996-2025 (\% del PIB de los últimos cuatro trimestres). Los rombos son
 las cifras del FMI a diciembre de 2023, 2024 y 2025 (Tabla 5.2). Fuente:
 elaboración propia con datos del MECON, el BCRA y el INDEC; FMI (2026,
 anexo II, cuadro 2).}
@@ -215,7 +217,7 @@ endógenas y las exógenas.
 
 \begin{figure}
 \centering
-\includegraphics{fig5_2_variables_endogenas.png}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Variables endógenas del SVARX en 1996-2025. El crecimiento es la variación trimestral del PIB real sin desestacionalizar. El EMBI de 1996T1-1998T3 y el TCRM de 1996 provienen de los empalmes de la sección 5.4. Las líneas punteadas marcan los quiebres de Bai y Perron. Fuente: elaboración propia con datos del INDEC, el MECON, el BCRA y J.P. Morgan (sección 5.4).}]{fig5_2_variables_endogenas.png}}
 \caption[Variables endógenas del SVARX en 1996-2025]{Variables endógenas del SVARX en 1996-2025. El crecimiento es
 la variación trimestral del PIB real sin desestacionalizar. El EMBI de
 1996T1-1998T3 y el TCRM de 1996 provienen de los empalmes de la sección
@@ -226,7 +228,7 @@ elaboración propia con datos del INDEC, el MECON, el BCRA y J.P. Morgan
 
 \begin{figure}
 \centering
-\includegraphics{fig5_3_fed_y_vix.png}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Variables exógenas del SVARX. Arriba, tasa de política de la Reserva Federal: tasa de fondos federales y, en el límite cero, tasa sombra de Wu y Xia (2016). Abajo, VIX. Promedios trimestrales. Fuente: elaboración propia con datos de Board of Governors of the Federal Reserve System (s. f.), Federal Reserve Bank of Atlanta (s. f.) y CBOE, descargados de Yahoo Finance.}]{fig5_3_fed_y_vix.png}}
 \caption[Variables exógenas del SVARX]{Variables exógenas del SVARX. Arriba, tasa de política de la
 Reserva Federal: tasa de fondos federales y, en el límite cero, tasa
 sombra de Wu y Xia (2016). Abajo, VIX. Promedios trimestrales. Fuente:
@@ -243,14 +245,15 @@ fines de 2023, 2024 y 2025.
 \Needspace{8\baselineskip}\addcontentsline{lot}{table}{Tabla 5.2. Deuda pública: esta tesis y FMI (\% del PIB, diciembre)}\textbf{Tabla 5.2. Deuda pública: esta tesis y FMI (\% del PIB,
 diciembre)}
 
+{\def\LTcaptype{none} % do not increment counter
 {\footnotesize\setlength{\tabcolsep}{3pt}\begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.2400}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.1300}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.1300}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.1300}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.1300}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.1200}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 12\tabcolsep) * \real{0.1200}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.2400}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1300}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1300}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1300}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1300}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1200}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Concepto
@@ -281,12 +284,15 @@ restan & 0,8 & no se restan \\
 Deuda consolidada con el BCRA & 128,2 & 111,1 & 61,1 & 53,6 & 61,0 &
 52,1 \\
 \end{longtable}}
+}
 
 Fuente: elaboración propia con datos del MECON, el BCRA y el INDEC; FMI
 (2026, anexo II, cuadro 2, líneas 1, 3, 4 y 5). En el cuadro del FMI, la
 deuda consolidada es la deuda federal en manos de tenedores ajenos al
 sector público más los pasivos del BCRA, sin restar los depósitos del
-Tesoro.
+Tesoro; las diferencias menores al sumar las filas de la fuente del FMI
+(0,6 pp en 2023 y 0,1 pp en 2025) provienen directamente del cuadro
+publicado por el organismo.
 
 La deuda federal bruta propia queda entre 1,1 y 2,6 puntos por debajo de
 la del FMI (sección 5.2). La consolidada queda 17,1 puntos por encima en

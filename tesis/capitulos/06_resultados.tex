@@ -46,13 +46,13 @@ TCRM sí (p \textless{} 0,001). Rechazan la normalidad multivariada
 \subsection{Binarias presidenciales}
 
 Las binarias de mandato entran como exógenas (sección 4.3). Los
-contrastes de Wald las rechazan conjuntamente en las ecuaciones del
+contrastes de Wald rechazan su nulidad conjunta en las ecuaciones del
 resultado primario (p = 0,014), del EMBI (p \textless{} 0,001) y del
 TCRM (p = 0,005), no en la del crecimiento (p = 0,127), y la razón de
-verosimilitud del sistema completo las rechaza (p \textless{} 0,001;
-Apéndice, sección A.3). Pesan en los resultados y modifican varias
-cifras de las secciones 6.3 y 6.5, por lo que la variante sin ellas se
-informa en la Tabla 6.6.
+verosimilitud del sistema completo rechaza también la hipótesis nula
+conjunta (p \textless{} 0,001; Apéndice, sección A.3). Pesan en los
+resultados y modifican varias cifras de las secciones 6.3 y 6.5, por lo
+que la variante sin ellas se informa en la Tabla 6.6.
 
 \subsection{Reacción fiscal}
 
@@ -65,12 +65,13 @@ intervalos que excluyen el cero, en los dos perímetros.
 
 \Needspace{8\baselineskip}\addcontentsline{lot}{table}{Tabla 6.1. Reacción fiscal según el perímetro de la deuda}\textbf{Tabla 6.1. Reacción fiscal según el perímetro de la deuda}
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.3400}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1200}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1400}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2000}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.3400}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1400}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Perímetro
@@ -92,6 +93,7 @@ Deuda federal bruta (principal) & 0,0466 & {[}0,0231; 0,0835{]} & 0,079
 Deuda consolidada con el BCRA (extensión) & 0,0481 & {[}0,0106;
 0,0887{]} & 0,062 & {[}0,019; 0,117{]} \\
 \end{longtable}
+}
 
 Fuente: elaboración propia.
 
@@ -141,7 +143,7 @@ claridad los efectos indirectos de la FED del ruido.
 
 \begin{figure}
 \centering
-\includegraphics{fig6_1_respuesta_fed.png}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Respuestas al impulso ante una suba de la tasa de la FED. Aumento de un desvío estándar (0,501 puntos porcentuales) en la variación trimestral de la tasa; deuda federal bruta, dos rezagos, parámetros de mínimos cuadrados e intervalos de 90\% del bootstrap. Fuente: elaboración propia.}]{fig6_1_respuesta_fed.png}}
 \caption[Respuestas al impulso ante una suba de la tasa de la FED]{Respuestas al impulso ante una suba de la tasa de la FED.
 Aumento de un desvío estándar (0,501 puntos porcentuales) en la
 variación trimestral de la tasa; deuda federal bruta, dos rezagos,
@@ -164,6 +166,7 @@ punto de partida.
 \Needspace{8\baselineskip}\addcontentsline{lot}{table}{Tabla 6.2. Deuda federal bruta simulada (\% del PIB), percentiles}\textbf{Tabla 6.2. Deuda federal bruta simulada (\% del PIB),
 percentiles}
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}llllll@{}}
 \toprule\noalign{}
 Año & p5 & p25 & Mediana & p75 & p95 \\
@@ -177,12 +180,13 @@ Año & p5 & p25 & Mediana & p75 & p95 \\
 2033 & 26,7 & 38,1 & 47,4 & 58,6 & 78,9 \\
 2035 & 17,7 & 30,4 & 41,4 & 55,9 & 84,3 \\
 \end{longtable}
+}
 
 Fuente: elaboración propia. Estimación central, 20.000 trayectorias.
 
 \begin{figure}
 \centering
-\includegraphics{fig6_2_abanico_deuda.png}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Gráfico de abanico de la deuda federal bruta simulada, 2025-2035 (\% del PIB). Escenario base del FMI (2026) con shocks estructurales del SVARX y variables externas simuladas; estimación central con parámetros de mínimos cuadrados y 20.000 trayectorias. La línea discontinua es la senda base del FMI. Fuente: elaboración propia.}]{fig6_2_abanico_deuda.png}}
 \caption[Gráfico de abanico de la deuda federal bruta simulada, 2025-2035 (\% del PIB)]{Gráfico de abanico de la deuda federal bruta simulada,
 2025-2035 (\% del PIB). Escenario base del FMI (2026) con \emph{shocks}
 estructurales del SVARX y variables externas simuladas; estimación
@@ -219,10 +223,11 @@ del escenario del FMI.
 \Needspace{8\baselineskip}\addcontentsline{lot}{table}{Tabla 6.3. Participación de cada bloque de \emph{shocks} en la varianza de la deuda en 2035}\textbf{Tabla 6.3. Participación de cada bloque de \emph{shocks} en la
 varianza de la deuda en 2035}
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.5200}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2000}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2800}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.5200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2800}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Bloque de \emph{shocks}
@@ -245,6 +250,7 @@ Externo (FED y VIX) & 59,4\% & {[}40,3; 88,3{]} \\
 29,1{]} \\
 No fiscal menos fiscal (diferencia) & 96,8 puntos & {[}90,8; 99,8{]} \\
 \end{longtable}
+}
 
 Fuente: elaboración propia. Los intervalos son percentiles 5 y 95 de las
 réplicas, sin corrección de sesgo, porque las participaciones están
@@ -269,7 +275,7 @@ y cambiario y de riesgo se superponen y no permiten ordenarlos entre sí.
 
 \begin{figure}
 \centering
-\includegraphics{fig6_3_varianza_por_bloque.png}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Varianza de la deuda en 2035 por bloque de shocks. Participación de los bloques fiscal, de actividad, cambiario y de riesgo, y externo en la varianza de la deuda federal bruta simulada en 2035; estimación central e intervalos de 90\%. Fuente: elaboración propia.}]{fig6_3_varianza_por_bloque.png}}
 \caption[Varianza de la deuda en 2035 por bloque de \emph{shocks}]{Varianza de la deuda en 2035 por bloque de \emph{shocks}.
 Participación de los bloques fiscal, de actividad, cambiario y de
 riesgo, y externo en la varianza de la deuda federal bruta simulada en
@@ -326,13 +332,14 @@ primario necesario con el previsto año por año, se activa con
 
 \begin{figure}
 \centering
-\includegraphics{fig6_4_suficiencia_superavit.png}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Suficiencia del superávit primario. Probabilidad de no estabilización en 2031, con la métrica anual y con la definición operativa del FMI, según el resultado primario de 2031, con el resultado primario de todos los años del escenario base del FMI (2026) desplazado en la misma magnitud; las líneas verticales marcan el escenario base del FMI (2,3\%) y el máximo anual de 1996-2025 (3,3\%). Estimación central. Fuente: elaboración propia.}]{fig6_4_suficiencia_superavit.png}}
 \caption[Suficiencia del superávit primario]{Suficiencia del superávit primario. Probabilidad de no
 estabilización en 2031, con la métrica anual y con la definición
 operativa del FMI, según el resultado primario de 2031, con el resultado
 primario de todos los años del escenario base del FMI (2026) desplazado
-en la misma magnitud; la línea vertical marca el máximo anual de
-1996-2025. Estimación central. Fuente: elaboración propia.}
+en la misma magnitud; las líneas verticales marcan el escenario base del
+FMI (2,3\%) y el máximo anual de 1996-2025 (3,3\%). Estimación central.
+Fuente: elaboración propia.}
 \end{figure}
 
 \section{Contraste de H1b}
@@ -347,13 +354,14 @@ operativa del organismo, y se informa al lado la métrica anual (sección
 
 \Needspace{8\baselineskip}\addcontentsline{lot}{table}{Tabla 6.4. Contraste de H1b}\textbf{Tabla 6.4. Contraste de H1b}
 
+{\def\LTcaptype{none} % do not increment counter
 {\footnotesize\setlength{\tabcolsep}{3pt}\begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1600}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2800}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1600}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1400}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1200}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1400}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1600}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.2800}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1600}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1400}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1400}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Horizonte
@@ -381,6 +389,7 @@ Criterio
 2035 (diez años) & Anual (complemento) & 29,0\% & {[}25,0; 36,1{]} &
 menos de 3\% & Lo supera \\
 \end{longtable}}
+}
 
 Fuente: elaboración propia. Error de Monte Carlo de la estimación
 central con la métrica anual: 0,32 puntos. Los límites inferiores de
@@ -432,11 +441,12 @@ deuda federal bruta.
 
 \Needspace{8\baselineskip}\addcontentsline{lot}{table}{Tabla 6.5. Efecto de la FED sobre la deuda federal bruta}\textbf{Tabla 6.5. Efecto de la FED sobre la deuda federal bruta}
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.3400}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2200}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2200}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2200}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3400}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2200}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Escenario
@@ -456,6 +466,7 @@ Nivel 0,501 pp más alto desde 2026T1 & +1,0 {[}-0,3; 1,6{]} & +1,9
 Senda de 2022-2025 repetida en 2026-2029 & +6,7 {[}0,6; 12,8{]} & +18,4
 {[}6,3; 29,1{]} & +19,3 {[}-0,3; 31,3{]} \\
 \end{longtable}
+}
 
 Fuente: elaboración propia. Diferencias respecto del escenario base;
 entre corchetes, intervalos de 90\%.
@@ -480,10 +491,11 @@ y los dos efectos sobre la deuda esperada ({[}-0,4; 3,4{]} y {[}-8,4;
 efecto de la senda sobre la probabilidad excluye el cero en 20 de 21; la
 excepción son los datos desde 2004.
 
-El efecto sobre la deuda esperada lo incluye en 7 de las 21, lo excluye
-en 11 (en cuatro de ellas con un límite inferior menor que 0,1 punto),
-tiene un límite inferior de 0,00 en una (sin los \emph{shocks} de
-2001T4-2005T3) y no se informa en dos. En el escenario de un desvío
+El efecto sobre la deuda esperada lo incluye en 8 de las 21
+especificaciones (una de ellas, sin los \emph{shocks} de 2001T4-2005T3,
+con un límite inferior de -0,004 que redondea a 0,00), lo excluye en 11
+(en cinco de ellas con un límite inferior menor que 0,1 punto antes de
+redondear) y no se informa en dos. En el escenario de un desvío
 estándar, el efecto sobre la probabilidad incluye el cero en 2 de 21
 (datos desde 2004 y sin binarias presidenciales), y el efecto sobre la
 deuda, en 4, y no se informa en 2.
@@ -533,15 +545,16 @@ sección A.10.
 
 \Needspace{8\baselineskip}\addcontentsline{lot}{table}{Tabla 6.6. Robustez (selección)}\textbf{Tabla 6.6. Robustez (selección)}
 
+{\def\LTcaptype{none} % do not increment counter
 {\footnotesize\setlength{\tabcolsep}{3pt}\begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.2600}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1300}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1200}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1200}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.0900}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.1000}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.0900}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 14\tabcolsep) * \real{0.0900}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.2600}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1300}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1200}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.0900}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.0900}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.0900}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Especificación
@@ -552,13 +565,13 @@ No estabilización 2031, anual
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 No estabilización 2035, anual
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Ancho en 2031
+Ancho en 2031 (pp del PIB)
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-No fiscal menos fiscal
+No fiscal menos fiscal (puntos)
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Senda de la FED: probabilidad 2035
+Senda de la FED: probabilidad 2035 (pp)
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Senda de la FED: deuda 2035
+Senda de la FED: deuda 2035 (pp del PIB)
 \end{minipage} \\
 \midrule\noalign{}
 \endhead
@@ -593,20 +606,23 @@ Parámetros corregidos por sesgo (Kilian, 1998) & 6,0\% {[}0,0; 11,5{]} &
 99,8{]} & 18,8 {[}5,1; 32,5{]} & 25,0 {[}-11,6; 45,4{]} \\
 \emph{Shocks} a la manera del FMI, deuda federal bruta & 29,1\% & 24,1\%
 & 20,6\% & 148,4 & no aplica & no aplica & no aplica \\
-FMI (2026), deuda federal bruta & 1\% & 1\% & menos de 3\% & 71,5 & no
-aplica & no aplica & no aplica \\
+FMI (2026), deuda federal bruta & 1\% & no aplica & no aplica & 71,5 &
+no aplica & no aplica & no aplica \\
 \end{longtable}}
+}
 
 Fuente: elaboración propia y FMI (2026, anexo II). Entre corchetes,
-intervalos de 90\%. La fila a la manera del FMI no tiene intervalo
-porque ese procedimiento no estima parámetros. ``No se informa'': la
-media de la deuda en 2035 es inestable en esas especificaciones, porque
-trayectorias explosivas dominan el promedio en una parte de las réplicas
-(368 de 1.000 con la deuda consolidada y 32 con los datos desde 2004).
-Las probabilidades no dependen de la media, pero sus intervalos salen de
-las mismas réplicas, de modo que en la deuda consolidada también son
-menos confiables. En la deuda consolidada tampoco se informa el reparto
-de la varianza, que esas trayectorias dominan.
+intervalos de 90\%. El FMI no calcula la métrica anual; con su
+definición operativa, la probabilidad a diez años (2035) es menor que
+3\%. La fila a la manera del FMI no tiene intervalo porque ese
+procedimiento no estima parámetros. ``No se informa'': la media de la
+deuda en 2035 es inestable en esas especificaciones, porque trayectorias
+explosivas dominan el promedio en una parte de las réplicas (368 de
+1.000 con la deuda consolidada y 32 con los datos desde 2004). Las
+probabilidades no dependen de la media, pero sus intervalos salen de las
+mismas réplicas, de modo que en la deuda consolidada también son menos
+confiables. En la deuda consolidada tampoco se informa el reparto de la
+varianza, que esas trayectorias dominan.
 
 \subsection{Efecto sobre las hipótesis}
 
@@ -617,13 +633,14 @@ especificación. Con la métrica anual, el límite inferior supera las
 cifras del FMI en todas, con valores de entre 16,3\% (tres rezagos) y
 27,7\% (un rezago) en 2031 y de entre 18,0\% y 32,3\% en 2035. La
 condición (i) de H1a también se sostiene, con una diferencia entre los
-\emph{shocks} no fiscales y el fiscal excluye el cero en las 20 en que
-se informa, con un menor límite inferior de 67,3 puntos. El efecto de la
-senda de la FED sobre la probabilidad excluye el cero en todas menos la
-de los datos desde 2004, la especificación con menos observaciones; el
-efecto sobre la deuda esperada lo incluye en 7 de las 21, lo excluye en
-11 (cuatro de ellas con un límite inferior menor que 0,1 punto), tiene
-un límite inferior de 0,00 en una y no se informa en dos.
+\emph{shocks} no fiscales y el fiscal que excluye el cero en las 20 en
+que se informa, con un menor límite inferior de 67,3 puntos. El efecto
+de la senda de la FED sobre la probabilidad excluye el cero en todas
+menos la de los datos desde 2004, la especificación con menos
+observaciones; el efecto sobre la deuda esperada lo incluye en 8 de las
+21 (una con límite inferior de -0,004, que redondea a 0,00), lo excluye
+en 11 (cinco de ellas con un límite inferior menor que 0,1 punto antes
+de redondear) y no se informa en dos.
 
 Las variantes de identificación, con dos ordenamientos de Cholesky
 (resultado primario primero y resultado primario último) y elasticidades
@@ -690,11 +707,12 @@ y en diferencias, y tres en la mixta.
 
 \Needspace{8\baselineskip}\addcontentsline{lot}{table}{Tabla 6.7. Veredictos con variables en niveles y en diferencias}\textbf{Tabla 6.7. Veredictos con variables en niveles y en diferencias}
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.4545}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.1818}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.1818}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.1818}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.4545}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1818}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1818}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1818}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Medida
@@ -712,33 +730,37 @@ Diferencias
 H1a (i): límite inferior de la diferencia no fiscal menos fiscal
 (puntos) & 91,3 & 58,5 & 64,3 \\
 H1a (ii): probabilidad en 2031 con el resultado primario en su máximo
-histórico & 0,87\% & 1,44\% & 1,07\% \\
+histórico & 0,87\% & 1,44\% & 1,08\% \\
 Veredicto sobre H1a & No respaldada & Respaldada & Respaldada \\
 H1b: probabilidad en 2031, definición del FMI & 3,0\% {[}0,0; 5,9{]} &
 3,8\% {[}0,0; 7,5{]} & 3,6\% {[}0,0; 6,9{]} \\
 H1b: probabilidad en 2035, definición del FMI & 4,9\% {[}0,0; 9,7{]} &
 5,6\% {[}0,0; 11,3{]} & 3,8\% {[}0,0; 7,3{]} \\
 Veredicto sobre H1b & No respaldada & No respaldada & No respaldada \\
-H2: senda de 2022-2025, probabilidad en 2035 (pp) & 16,3 {[}1,1; 31,3{]}
-& 8,5 {[}0,3; 17,0{]} & -0,4 {[}-5,2; 3,6{]} \\
+H2: senda de 2022-2025, probabilidad en 2035, definición del FMI (pp) &
+16,3 {[}1,1; 31,3{]} & 8,5 {[}0,3; 17,0{]} & -0,4 {[}-5,2; 3,6{]} \\
 H2: senda de 2022-2025, deuda en 2035 (pp del PIB) & 19,1 {[}-2,2;
 30,2{]} & 5,3 {[}-3,5; 11,0{]} & 1,1 {[}-0,1; 3,9{]} \\
 Veredicto sobre H2 & Parcial & Parcial & No respaldada \\
 \end{longtable}
+}
 
 Fuente: elaboración propia. Intervalos de 90\%. Las tres columnas usan
-la misma muestra, de modo que las cifras en niveles difieren levemente
-de las de las tablas anteriores.
+la misma muestra (110 trimestres), por lo que las cifras en niveles
+difieren levemente de las tablas anteriores; la fila de H2 sobre la
+probabilidad usa la definición operativa del FMI (con la métrica anual
+es 18,0 {[}5,8; 27,7{]}, 10,1 {[}2,3; 18,0{]} y -2,7 {[}-9,2; 5,3{]},
+con los mismos veredictos).
 
 H1b no cambia. En las tres especificaciones la probabilidad con la
 definición del FMI es del orden de la del organismo y los intervalos
 incluyen su cifra. Con los órdenes de Hannan-Quinn, un rezago en la
-mixta y cuatro en diferencias, tampoco cambia, H1a se respalda en la
+mixta y cuatro en diferencias, tampoco cambia; H1a se respalda en la
 mixta y no en diferencias, y H2 queda parcialmente respaldada en las
 dos. La condición (i) de H1a se cumple siempre. La condición (ii), en
 cambio, depende de si la probabilidad con el superávit en su máximo
 histórico queda por debajo del 1\% del FMI. Esa probabilidad es 0,87\%
-en niveles contra 1,07\% y 1,44\% en las alternativas, valores muy
+en niveles contra 1,08\% y 1,44\% en las alternativas, valores muy
 cercanos al umbral, y por eso el veredicto de H1a es frágil frente a la
 especificación. El efecto de la senda de la FED sobre la probabilidad se
 reduce a la mitad con la mixta y desaparece con diferencias, una lectura
@@ -774,7 +796,7 @@ largo plazo.
 
 \begin{figure}
 \centering
-\includegraphics{fig6_5_probabilidad_no_estabilizacion.png}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Probabilidad de no estabilización por especificación, con la métrica anual. Estimaciones centrales en 2031 y 2035 con intervalos de 90\%, y cifras del FMI (2026): 1\% a mediano plazo y menos de 3\% a diez años. La variante a la manera del FMI no tiene intervalo porque no estima parámetros. Fuente: elaboración propia.}]{fig6_5_probabilidad_no_estabilizacion.png}}
 \caption[Probabilidad de no estabilización por especificación, con la métrica anual]{Probabilidad de no estabilización por especificación, con la
 métrica anual. Estimaciones centrales en 2031 y 2035 con intervalos de
 90\%, y cifras del FMI (2026): 1\% a mediano plazo y menos de 3\% a diez

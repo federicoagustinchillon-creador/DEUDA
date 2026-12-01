@@ -116,7 +116,7 @@
 - fiscal_%var: niveles (muestra 1998T3) 1,6 [0,1; 4,3]; mixta (3 rezagos) 10,2 [2,1; 20,8]; diferencias (2 rezagos) 11,9 [2,0; 17,9]; mixta (1 rezago) 17,7 [2,6; 29,4]; diferencias (4 rezagos) 7,5 [0,8; 9,5]
 - nofiscal-fiscal_p05: niveles (muestra 1998T3) 91,3; mixta (3 rezagos) 58,5; diferencias (2 rezagos) 64,3; mixta (1 rezago) 41,3; diferencias (4 rezagos) 81,0
 - H1a(i): niveles (muestra 1998T3) True; mixta (3 rezagos) True; diferencias (2 rezagos) True; mixta (1 rezago) True; diferencias (4 rezagos) True
-- p2031_en_max_pb: niveles (muestra 1998T3) 0,87; mixta (3 rezagos) 1,44; diferencias (2 rezagos) 1,07; mixta (1 rezago) 3,92; diferencias (4 rezagos) 0,38
+- p2031_en_max_pb: niveles (muestra 1998T3) 0,87; mixta (3 rezagos) 1,44; diferencias (2 rezagos) 1,08; mixta (1 rezago) 3,92; diferencias (4 rezagos) 0,38
 - H1a(ii): niveles (muestra 1998T3) False; mixta (3 rezagos) True; diferencias (2 rezagos) True; mixta (1 rezago) True; diferencias (4 rezagos) False
 - H1a: niveles (muestra 1998T3) no respaldada; mixta (3 rezagos) respaldada; diferencias (2 rezagos) respaldada; mixta (1 rezago) respaldada; diferencias (4 rezagos) no respaldada
 - p_fmi_2031: niveles (muestra 1998T3) 3,0 [0,0; 5,9]; mixta (3 rezagos) 3,8 [0,0; 7,5]; diferencias (2 rezagos) 3,6 [0,0; 6,9]; mixta (1 rezago) 7,5 [0,8; 14,2]; diferencias (4 rezagos) 1,9 [0,0; 3,8]

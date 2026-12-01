@@ -117,7 +117,7 @@ Los quiebres se recalculan al reestimar con otra serie o muestra. Cuando uno coi
 
 ## A.4 Selección del orden del VAR
 
-Muestra efectiva común 1998-2025 (111 trimestres) para todos los órdenes (sección 4.5). El punto de partida es el orden que elige el criterio de Schwarz entre los órdenes estables (Ivanov y Kilian, 2005); si sus residuos rechazan la ausencia de autocorrelación, se toma el menor orden mayor que no la rechaza y, si ninguno la rechaza al 5%, el orden estable con el mayor p-valor de Portmanteau.
+Muestra efectiva común 1998-2025 (111 trimestres) para todos los órdenes (sección 4.5). El punto de partida es el orden que elige el criterio de Schwarz entre los órdenes estables (Ivanov y Kilian, 2005); si sus residuos rechazan la ausencia de autocorrelación, se toma el menor orden mayor que no la rechaza y, si todos la rechazan al 5%, el orden estable no menor que el de Schwarz con el mayor p-valor de Portmanteau.
 
 ### Deuda federal bruta (principal)
 
@@ -132,13 +132,15 @@ Orden del criterio de Schwarz: 1. Orden elegido: 2.
 | 5 | 11,909 | 15,619 | 13,414 | 1,005 | no | < 0,001 |
 | 6 | 11,828 | 15,928 | 13,491 | 1,008 | no | < 0,001 |
 
+### Deuda consolidada con el BCRA (extensión)
+
 Con la deuda consolidada con el BCRA (extensión), la misma regla elige 1 rezago (raíz máxima 0,683, Portmanteau p = 0,147); muestra efectiva 2003-2025 (90 trimestres), desde 2002 (sección 5.2).
 
 ## A.5 Diagnósticos de los residuos
 
 Portmanteau con 12 rezagos (autocorrelación), Jarque-Bera multivariada (normalidad), ARCH-LM con cuatro rezagos por ecuación (heterocedasticidad condicional) y estabilidad (1 = estable).
 
-| Prueba (p-valor salvo estabilidad) | federal bruta (principal) | consolidada con el BCRA (extensión) |
+| Prueba (p-valor salvo estabilidad) | Federal bruta (principal) | Consolidada con el BCRA (extensión) |
 |--------------------------------------------|----------------------------|----------------------------|
 | Portmanteau (12 rezagos) | 0,031 | 0,147 |
 | Normalidad multivariada (p-valor) | < 0,001 | < 0,001 |
@@ -241,8 +243,8 @@ Estimación central con los parámetros de MCO y 20.000 trayectorias (error de M
 | Varianza total de la deuda 2035 (puntos del PIB al cuadrado) | 441,0 | [112,2; 1.149,7] |
 | Suma de las varianzas de los cuatro bloques | 606,1 | [125,4; 1.709,0] |
 | No fiscal menos fiscal (puntos) | 96,8 | [90,8; 99,8] |
-| FED, nivel 0,50 pp más alto: diferencia en la probabilidad 2035 (pp) | 1,9 | [0,3; 3,2] |
-| FED, nivel 0,50 pp más alto: diferencia en la deuda media 2035 (pp del PIB) | 2,0 | [0,4; 3,2] |
+| FED, nivel 0,501 pp más alto: diferencia en la probabilidad 2035 (pp) | 1,9 | [0,3; 3,2] |
+| FED, nivel 0,501 pp más alto: diferencia en la deuda media 2035 (pp del PIB) | 2,0 | [0,4; 3,2] |
 | FED, senda 2022-2025: diferencia en la probabilidad 2031 (pp) | 6,7 | [0,6; 12,8] |
 | FED, senda 2022-2025: diferencia en la probabilidad 2035 (pp) | 18,4 | [6,3; 29,1] |
 | FED, senda 2022-2025: diferencia en la deuda media 2035 (pp del PIB) | 19,3 | [-0,3; 31,3] |
@@ -250,7 +252,7 @@ Estimación central con los parámetros de MCO y 20.000 trayectorias (error de M
 
 ## A.10 Robustez completa
 
-La primera tabla muestra la probabilidad de no estabilización y el ancho del abanico, y la segunda, el reparto de la varianza y el efecto de la FED. Entre corchetes, intervalos de 90%: de Hall, salvo las participaciones y varianzas y la diferencia entre *shocks* no fiscales y fiscal, que usan percentiles simples de las réplicas. Las columnas de la definición operativa del FMI usan la reconstrucción de la sección 4.6: los impulsores del escenario en el año final más el *shock* promedio de cada trayectoria, sin variación del tipo de cambio real ni ajuste *stock*-flujo (FMI, 2022, recuadro 3). La columna de la deuda de la senda de la FED se muestra con dos decimales para distinguir los intervalos que tocan el cero. "No se informa": más de 1% de las réplicas (10% en la columna del reparto de la varianza) tiene trayectorias explosivas que dominan la media de la deuda. Todas las especificaciones usan los mismos números aleatorios, de modo que las diferencias entre filas no provienen del sorteo. Las filas a la manera del FMI no tienen intervalo porque ese procedimiento no estima parámetros. Fuente de la última fila: FMI (2026, anexo II, cuadro 7 y párrafo 9).
+La primera tabla muestra la probabilidad de no estabilización y el ancho del abanico, y la segunda, el reparto de la varianza y el efecto de la FED. Entre corchetes, intervalos de 90%: de Hall, salvo las participaciones y varianzas y la diferencia entre *shocks* no fiscales y fiscal, que usan percentiles simples de las réplicas. Las columnas de la definición operativa del FMI usan la reconstrucción de la sección 4.6: los impulsores del escenario en el año final más el *shock* promedio de cada trayectoria, sin variación del tipo de cambio real ni ajuste *stock*-flujo (FMI, 2022, recuadro 3). La columna de la deuda de la senda de la FED se muestra con dos decimales para distinguir los intervalos que tocan el cero. "No se informa": más de 1% de las réplicas (10% en la columna del reparto de la varianza) tiene trayectorias explosivas que dominan la media o la varianza de la deuda. Todas las especificaciones usan los mismos números aleatorios, de modo que las diferencias entre filas no provienen del sorteo. Las filas a la manera del FMI no tienen intervalo porque ese procedimiento no estima parámetros. Fuente de la última fila: FMI (2026, anexo II, cuadro 7 y párr. 9).
 
 | Especificación | 2031, métrica anual (%) | 2035, métrica anual (%) | 2031, definición del FMI (%) | 2035, definición del FMI (%) | Ancho del abanico 2031 |
 |-----------------------------|--------------|--------------|--------------|--------------|---------------|
@@ -277,11 +279,11 @@ La primera tabla muestra la probabilidad de no estabilización y el ancho del ab
 | Parámetros corregidos por sesgo (Kilian, 1998) | 29,1 [20,8; 35,0] | 31,4 [26,5; 38,4] | 6,0 [0,0; 11,5] | 10,8 [0,0; 21,2] | 50,0 |
 | *Shocks* a la manera del FMI, deuda federal bruta | 24,1 | 20,6 | 29,1 | 19,1 | 148,4 |
 | *Shocks* a la manera del FMI, deuda consolidada | 26,2 | 19,5 | 16,1 | 7,3 | 63,4 |
-| FMI (2026), deuda federal bruta | 1,0 | menos de 3 | 1,0 | menos de 3 | 71,5 |
+| FMI (2026), deuda federal bruta | no aplica | no aplica | 1,0 | menos de 3 | 71,5 |
 
 Segunda tabla: reparto de la varianza entre *shocks* y efecto de la senda de la FED de 2022-2025.
 
-| Especificación | No fiscal menos fiscal (puntos) | Senda de la FED: probabilidad 2035 (pp) | Senda de la FED: deuda 2035 (pp) |
+| Especificación | No fiscal menos fiscal (puntos) | Senda de la FED: probabilidad 2035 (pp) | Senda de la FED: deuda 2035 (pp del PIB) |
 |----------------------------------|----------------------|----------------------|----------------------|
 | Principal (deuda federal bruta) | 96,8 [90,8; 99,8] | 18,4 [6,3; 29,1] | 19,29 [-0,31; 31,34] |
 | Deuda consolidada con el BCRA | no se informa | 19,2 [3,2; 33,8] | no se informa |

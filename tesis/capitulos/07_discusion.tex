@@ -3,7 +3,7 @@
 \section{Qué cambia respecto del diagnóstico del FMI}
 
 El FMI (2026) concluye que la deuda federal bruta argentina es
-sostenible pero no con alta probabilidad, y estima en 1\% la
+sostenible, pero no con alta probabilidad, y estima en 1\% la
 probabilidad de que no se estabilice en el mediano plazo. Esta tesis
 mide la misma deuda desde el mismo punto de partida, con el mismo
 escenario y horizonte. Con la definición operativa del FMI, que es la
@@ -88,7 +88,7 @@ que comparte con el SVARX deuda, identidad y métricas (Figura 7.1).
 
 \begin{figure}
 \centering
-\includegraphics{fig7_1_abanico_svarx_vs_fmi.png}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Abanicos con shocks del SVARX y con shocks a la manera del FMI. Deuda federal bruta simulada, percentiles 5 y 95 y mediana (\% del PIB); los shocks a la manera del FMI son bloques de dos años de desvíos históricos de los impulsores anuales de la ventana 1996-2025. El límite inferior de ese procedimiento llega a valores negativos, porque no restringe la deuda a ser positiva. Fuente: elaboración propia.}]{fig7_1_abanico_svarx_vs_fmi.png}}
 \caption[Abanicos con \emph{shocks} del SVARX y con \emph{shocks} a la manera del FMI]{Abanicos con \emph{shocks} del SVARX y con \emph{shocks} a la
 manera del FMI. Deuda federal bruta simulada, percentiles 5 y 95 y
 mediana (\% del PIB); los \emph{shocks} a la manera del FMI son bloques
@@ -107,22 +107,23 @@ o fijando cada impulsor en su media.
 
 \begin{figure}
 \centering
-\includegraphics{fig7_2_impulsores_historicos.png}
+\pandocbounded{\includegraphics[keepaspectratio,alt={Impulsores anuales de la deuda en la ventana 1996-2025. Crecimiento real, tasa real efectiva, depreciación real y resultado primario que usa la variante a la manera del FMI, desde 1997, el primer año con los cuatro impulsores; la línea discontinua es la media del período y en rojo se marca 2002. Fuente: elaboración propia.}]{fig7_2_impulsores_historicos.png}}
 \caption[Impulsores anuales de la deuda en la ventana 1996-2025]{Impulsores anuales de la deuda en la ventana 1996-2025.
 Crecimiento real, tasa real efectiva, depreciación real y resultado
 primario que usa la variante a la manera del FMI, desde 1997, el primer
-año con los cuatro impulsores; la línea punteada es la media del período
-y en rojo se marca 2002. Fuente: elaboración propia.}
+año con los cuatro impulsores; la línea discontinua es la media del
+período y en rojo se marca 2002. Fuente: elaboración propia.}
 \end{figure}
 
 \Needspace{8\baselineskip}\addcontentsline{lot}{table}{Tabla 7.1. Diagnóstico de la variante con \emph{shocks} a la manera del FMI (deuda federal bruta)}\textbf{Tabla 7.1. Diagnóstico de la variante con \emph{shocks} a la
 manera del FMI (deuda federal bruta)}
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.4000}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2000}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2000}}
-  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2000}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.4000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2000}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Variante
@@ -144,6 +145,7 @@ Tasa real efectiva en su media & 20,5\% & 18,3\% & 92,3 \\
 Crecimiento en su media & 30,0\% & 25,6\% & 129,7 \\
 Resultado primario en su media & 24,2\% & 20,5\% & 155,9 \\
 \end{longtable}
+}
 
 Fuente: elaboración propia. Métrica anual; 20.000 trayectorias por
 variante, con los mismos números aleatorios que la Tabla 6.6.
@@ -250,10 +252,11 @@ definición operativa del FMI el efecto es parecido, 17,1 puntos {[}0,6;
 32,6{]}, pero no resiste Bonferroni. El efecto sobre la deuda esperada,
 +19,3 puntos del PIB, tiene un intervalo de {[}-0,3; 31,3{]} que incluye
 el cero por un margen mínimo, no resiste Bonferroni y excluye el cero en
-11 de las 21 especificaciones (en 7 lo incluye, en una el límite
-inferior es 0,00 y en dos no se informa). El escenario de un desvío
-estándar cumple el criterio en la especificación principal, con un
-efecto pequeño (1,9 puntos de probabilidad), pero no resiste Bonferroni.
+11 de las 21 especificaciones (en 8 lo incluye, una con límite inferior
+de -0,004 que redondea a 0,00, y en dos no se informa). El escenario de
+un desvío estándar cumple el criterio en la especificación principal,
+con un efecto pequeño (1,9 puntos de probabilidad), pero no resiste
+Bonferroni.
 
 El 77\% del aumento de la deuda en 2035 (14,8 de 19,3 puntos) viene del
 mayor costo de la deuda en dólares, que el modelo incorpora por
@@ -353,10 +356,10 @@ en desvíos respecto del escenario base, no alteran la proyección
 2026-2035, pero su precisión es limitada. Las binarias absorben
 diferencias de nivel entre gobiernos y no diferencias en la reacción
 fiscal, que exigirían más observaciones por mandato. La especificación
-sin binarias se informa en la sección 6.6; sus resultados no alteran la
-condición (i) de H1a ni el veredicto de H1b con cada métrica, pero
-reducen a la mitad el efecto de la senda de la FED, cuya magnitud
-depende entonces de esa especificación.
+sin binarias presidenciales se informa en la sección 6.6; sus resultados
+no alteran la condición (i) de H1a ni el veredicto de H1b con cada
+métrica, pero reducen a la mitad el efecto de la senda de la FED, cuya
+magnitud depende entonces de esa especificación.
 
 Las variables entran en niveles aunque el resultado primario y el nivel
 de la tasa de la FED parezcan tener raíz unitaria y las demás no se

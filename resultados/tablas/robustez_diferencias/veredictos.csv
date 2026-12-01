@@ -2,7 +2,7 @@
 fiscal_%var,1.6 [0.1; 4.3],10.2 [2.1; 20.8],11.9 [2.0; 17.9],17.7 [2.6; 29.4],7.5 [0.8; 9.5]
 nofiscal-fiscal_p05,91.3,58.5,64.3,41.3,81.0
 H1a(i),True,True,True,True,True
-p2031_en_max_pb,0.87,1.44,1.07,3.92,0.38
+p2031_en_max_pb,0.87,1.44,1.08,3.92,0.38
 H1a(ii),False,True,True,True,False
 H1a,no respaldada,respaldada,respaldada,respaldada,no respaldada
 p_fmi_2031,3.0 [0.0; 5.9],3.8 [0.0; 7.5],3.6 [0.0; 6.9],7.5 [0.8; 14.2],1.9 [0.0; 3.8]

@@ -1,4 +1,5 @@
 """Veredicto de H1a, H1b y H2 por especificación, con los criterios de la tesis (metodología, 4.6)."""
+from decimal import Decimal, ROUND_HALF_UP
 import pathlib
 
 import pandas as pd
@@ -27,11 +28,12 @@ for nombre, (carpeta, suf) in CORRIDAS.items():
         esc.append((prob, deuda))
     n_ok = sum(a + b for a, b in esc)
     h2 = "respaldada" if n_ok == 4 else ("parcial" if n_ok > 0 else "no respaldada")
+    p_max_r = float((Decimal(str(p_max)) * Decimal("100")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
     filas.append({
         "spec": nombre,
         "fiscal_%var": f"{g('vshare_fiscal'):.1f} [{g('vshare_fiscal','p05'):.1f}; {g('vshare_fiscal','p95'):.1f}]",
         "nofiscal-fiscal_p05": round(g("h1a_nofiscal_menos_fiscal", "p05"), 1),
-        "H1a(i)": h1a_i, "p2031_en_max_pb": round(100 * p_max, 2), "H1a(ii)": h1a_ii,
+        "H1a(i)": h1a_i, "p2031_en_max_pb": p_max_r, "H1a(ii)": h1a_ii,
         "H1a": "respaldada" if h1a_i and h1a_ii else "no respaldada",
         "p_fmi_2031": f"{100*g('base_p_noest_fmi_2031'):.1f} [{100*g('base_p_noest_fmi_2031','p05'):.1f}; {100*g('base_p_noest_fmi_2031','p95'):.1f}]",
         "p_fmi_2035": f"{100*g('base_p_noest_fmi_2035'):.1f} [{100*g('base_p_noest_fmi_2035','p05'):.1f}; {100*g('base_p_noest_fmi_2035','p95'):.1f}]",

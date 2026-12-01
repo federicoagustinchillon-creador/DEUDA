@@ -14,7 +14,7 @@ Con dos rezagos (sección 4.5), el sistema es estable, con un autovalor máximo 
 
 ### Binarias presidenciales
 
-Las binarias de mandato entran como exógenas (sección 4.3). Los contrastes de Wald las rechazan conjuntamente en las ecuaciones del resultado primario (p = 0,014), del EMBI (p < 0,001) y del TCRM (p = 0,005), no en la del crecimiento (p = 0,127), y la razón de verosimilitud del sistema completo las rechaza (p < 0,001; Apéndice, sección A.3). Pesan en los resultados y modifican varias cifras de las secciones 6.3 y 6.5, por lo que la variante sin ellas se informa en la Tabla 6.6.
+Las binarias de mandato entran como exógenas (sección 4.3). Los contrastes de Wald rechazan su nulidad conjunta en las ecuaciones del resultado primario (p = 0,014), del EMBI (p < 0,001) y del TCRM (p = 0,005), no en la del crecimiento (p = 0,127), y la razón de verosimilitud del sistema completo rechaza también la hipótesis nula conjunta (p < 0,001; Apéndice, sección A.3). Pesan en los resultados y modifican varias cifras de las secciones 6.3 y 6.5, por lo que la variante sin ellas se informa en la Tabla 6.6.
 
 ### Reacción fiscal
 
@@ -100,7 +100,7 @@ H1a no queda respaldada al cumplirse la condición (i), que no depende de la mé
 
 Con la métrica anual, la relación en 2035 no es monótona. La probabilidad baja hasta 0,13% con un desplazamiento de 6,25 puntos y vuelve a subir, a 1,99% con 10,00 puntos. Con superávits tan altos la deuda queda cerca de cero, y la métrica, que compara el resultado primario necesario con el previsto año por año, se activa con *shocks* pequeños.
 
-![Figura 6.4. Suficiencia del superávit primario. Probabilidad de no estabilización en 2031, con la métrica anual y con la definición operativa del FMI, según el resultado primario de 2031, con el resultado primario de todos los años del escenario base del FMI (2026) desplazado en la misma magnitud; la línea vertical marca el máximo anual de 1996-2025. Estimación central. Fuente: elaboración propia.](../tesis/figuras/fig6_4_suficiencia_superavit.png)
+![Figura 6.4. Suficiencia del superávit primario. Probabilidad de no estabilización en 2031, con la métrica anual y con la definición operativa del FMI, según el resultado primario de 2031, con el resultado primario de todos los años del escenario base del FMI (2026) desplazado en la misma magnitud; las líneas verticales marcan el escenario base del FMI (2,3%) y el máximo anual de 1996-2025 (3,3%). Estimación central. Fuente: elaboración propia.](../tesis/figuras/fig6_4_suficiencia_superavit.png)
 
 ## 6.4 Contraste de H1b
 
@@ -142,7 +142,7 @@ El efecto en 2031, que se acumula menos, tiene un límite inferior negativo en e
 
 La evidencia más sólida es la del efecto de la senda de 2022-2025 sobre la probabilidad. Con la corrección de Bonferroni, ese efecto sigue excluyendo el cero, con un intervalo de 95% de [4,1; 30,8]. El del escenario de un desvío estándar sobre la probabilidad ([-0,1; 3,3]) y los dos efectos sobre la deuda esperada ([-0,4; 3,4] y [-8,4; 32,8]) no lo excluyen. Entre las especificaciones de robustez, el efecto de la senda sobre la probabilidad excluye el cero en 20 de 21; la excepción son los datos desde 2004.
 
-El efecto sobre la deuda esperada lo incluye en 7 de las 21, lo excluye en 11 (en cuatro de ellas con un límite inferior menor que 0,1 punto), tiene un límite inferior de 0,00 en una (sin los *shocks* de 2001T4-2005T3) y no se informa en dos. En el escenario de un desvío estándar, el efecto sobre la probabilidad incluye el cero en 2 de 21 (datos desde 2004 y sin binarias presidenciales), y el efecto sobre la deuda, en 4, y no se informa en 2.
+El efecto sobre la deuda esperada lo incluye en 8 de las 21 especificaciones (una de ellas, sin los *shocks* de 2001T4-2005T3, con un límite inferior de -0,004 que redondea a 0,00), lo excluye en 11 (en cinco de ellas con un límite inferior menor que 0,1 punto antes de redondear) y no se informa en dos. En el escenario de un desvío estándar, el efecto sobre la probabilidad incluye el cero en 2 de 21 (datos desde 2004 y sin binarias presidenciales), y el efecto sobre la deuda, en 4, y no se informa en 2.
 
 Con la definición operativa del FMI, el efecto de la senda de 2022-2025 sobre la probabilidad de 2035 es parecido, 17,1 puntos [0,6; 32,6], y también excluye el cero, aunque no resiste la corrección de Bonferroni ([-3,6; 33,6]); el del escenario de un desvío estándar, 1,1 [-0,5; 2,2], lo incluye. Las medidas de la deuda esperada no dependen de la métrica.
 
@@ -158,7 +158,7 @@ La Tabla 6.6 resume las especificaciones alternativas más relevantes, y la Figu
 
 **Tabla 6.6. Robustez (selección)**
 
-| Especificación | No estabilización 2031, definición del FMI | No estabilización 2031, anual | No estabilización 2035, anual | Ancho en 2031 | No fiscal menos fiscal | Senda de la FED: probabilidad 2035 | Senda de la FED: deuda 2035 |
+| Especificación | No estabilización 2031, definición del FMI | No estabilización 2031, anual | No estabilización 2035, anual | Ancho en 2031 (pp del PIB) | No fiscal menos fiscal (puntos) | Senda de la FED: probabilidad 2035 (pp) | Senda de la FED: deuda 2035 (pp del PIB) |
 |--------------------------|-------------|------------|------------|---------|----------|---------|---------|
 | Principal (deuda federal bruta) | 3,1% [0,0; 6,3] | 27,7% [20,6; 34,7] | 29,0% [25,0; 36,1] | 40,5 | 96,8 [90,8; 99,8] | 18,4 [6,3; 29,1] | 19,3 [-0,3; 31,3] |
 | Sin binarias presidenciales | 6,2% [0,2; 12,0] | 31,8% [25,2; 36,3] | 31,1% [26,9; 35,9] | 47,1 | 77,9 [67,3; 99,4] | 9,7 [3,2; 16,5] | 9,2 [-0,2; 17,1] |
@@ -170,13 +170,13 @@ La Tabla 6.6 resume las especificaciones alternativas más relevantes, y la Figu
 | Datos desde 2004 | 6,3% [0,0; 12,5] | 31,1% [26,8; 39,3] | 32,2% [23,8; 42,0] | 48,4 | 90,3 [83,4; 100,0] | 17,5 [-1,9; 31,5] | no se informa |
 | Parámetros corregidos por sesgo (Kilian, 1998) | 6,0% [0,0; 11,5] | 29,1% [20,8; 35,0] | 31,4% [26,5; 38,4] | 50,0 | 93,6 [78,1; 99,8] | 18,8 [5,1; 32,5] | 25,0 [-11,6; 45,4] |
 | *Shocks* a la manera del FMI, deuda federal bruta | 29,1% | 24,1% | 20,6% | 148,4 | no aplica | no aplica | no aplica |
-| FMI (2026), deuda federal bruta | 1% | 1% | menos de 3% | 71,5 | no aplica | no aplica | no aplica |
+| FMI (2026), deuda federal bruta | 1% | no aplica | no aplica | 71,5 | no aplica | no aplica | no aplica |
 
-Fuente: elaboración propia y FMI (2026, anexo II). Entre corchetes, intervalos de 90%. La fila a la manera del FMI no tiene intervalo porque ese procedimiento no estima parámetros. "No se informa": la media de la deuda en 2035 es inestable en esas especificaciones, porque trayectorias explosivas dominan el promedio en una parte de las réplicas (368 de 1.000 con la deuda consolidada y 32 con los datos desde 2004). Las probabilidades no dependen de la media, pero sus intervalos salen de las mismas réplicas, de modo que en la deuda consolidada también son menos confiables. En la deuda consolidada tampoco se informa el reparto de la varianza, que esas trayectorias dominan.
+Fuente: elaboración propia y FMI (2026, anexo II). Entre corchetes, intervalos de 90%. El FMI no calcula la métrica anual; con su definición operativa, la probabilidad a diez años (2035) es menor que 3%. La fila a la manera del FMI no tiene intervalo porque ese procedimiento no estima parámetros. "No se informa": la media de la deuda en 2035 es inestable en esas especificaciones, porque trayectorias explosivas dominan el promedio en una parte de las réplicas (368 de 1.000 con la deuda consolidada y 32 con los datos desde 2004). Las probabilidades no dependen de la media, pero sus intervalos salen de las mismas réplicas, de modo que en la deuda consolidada también son menos confiables. En la deuda consolidada tampoco se informa el reparto de la varianza, que esas trayectorias dominan.
 
 ### Efecto sobre las hipótesis
 
-Con la definición operativa del FMI, el criterio de H1b se cumple solo en 2 de las 21 especificaciones, la deuda consolidada y el canal de tasas en pesos, de modo que el veredicto no depende de la especificación. Con la métrica anual, el límite inferior supera las cifras del FMI en todas, con valores de entre 16,3% (tres rezagos) y 27,7% (un rezago) en 2031 y de entre 18,0% y 32,3% en 2035. La condición (i) de H1a también se sostiene, con una diferencia entre los *shocks* no fiscales y el fiscal excluye el cero en las 20 en que se informa, con un menor límite inferior de 67,3 puntos. El efecto de la senda de la FED sobre la probabilidad excluye el cero en todas menos la de los datos desde 2004, la especificación con menos observaciones; el efecto sobre la deuda esperada lo incluye en 7 de las 21, lo excluye en 11 (cuatro de ellas con un límite inferior menor que 0,1 punto), tiene un límite inferior de 0,00 en una y no se informa en dos.
+Con la definición operativa del FMI, el criterio de H1b se cumple solo en 2 de las 21 especificaciones, la deuda consolidada y el canal de tasas en pesos, de modo que el veredicto no depende de la especificación. Con la métrica anual, el límite inferior supera las cifras del FMI en todas, con valores de entre 16,3% (tres rezagos) y 27,7% (un rezago) en 2031 y de entre 18,0% y 32,3% en 2035. La condición (i) de H1a también se sostiene, con una diferencia entre los *shocks* no fiscales y el fiscal que excluye el cero en las 20 en que se informa, con un menor límite inferior de 67,3 puntos. El efecto de la senda de la FED sobre la probabilidad excluye el cero en todas menos la de los datos desde 2004, la especificación con menos observaciones; el efecto sobre la deuda esperada lo incluye en 8 de las 21 (una con límite inferior de -0,004, que redondea a 0,00), lo excluye en 11 (cinco de ellas con un límite inferior menor que 0,1 punto antes de redondear) y no se informa en dos.
 
 Las variantes de identificación, con dos ordenamientos de Cholesky (resultado primario primero y resultado primario último) y elasticidades cíclicas de 0 y 0,5, no modifican la estimación central de la probabilidad, porque todas las especificaciones comparten el sorteo y los *shocks* estructurales reconstruyen los mismos residuos (sección 4.6); cambian el reparto de la varianza entre bloques y, levemente, los intervalos, porque en cada réplica la matriz de identificación se reestima (sección 4.6).
 
@@ -201,18 +201,18 @@ El VAR en niveles puede objetarse porque la teoría habitual pide variables esta
 | Medida | Niveles | Mixta | Diferencias |
 |----------------------------------------|----------------|----------------|----------------|
 | H1a (i): límite inferior de la diferencia no fiscal menos fiscal (puntos) | 91,3 | 58,5 | 64,3 |
-| H1a (ii): probabilidad en 2031 con el resultado primario en su máximo histórico | 0,87% | 1,44% | 1,07% |
+| H1a (ii): probabilidad en 2031 con el resultado primario en su máximo histórico | 0,87% | 1,44% | 1,08% |
 | Veredicto sobre H1a | No respaldada | Respaldada | Respaldada |
 | H1b: probabilidad en 2031, definición del FMI | 3,0% [0,0; 5,9] | 3,8% [0,0; 7,5] | 3,6% [0,0; 6,9] |
 | H1b: probabilidad en 2035, definición del FMI | 4,9% [0,0; 9,7] | 5,6% [0,0; 11,3] | 3,8% [0,0; 7,3] |
 | Veredicto sobre H1b | No respaldada | No respaldada | No respaldada |
-| H2: senda de 2022-2025, probabilidad en 2035 (pp) | 16,3 [1,1; 31,3] | 8,5 [0,3; 17,0] | -0,4 [-5,2; 3,6] |
+| H2: senda de 2022-2025, probabilidad en 2035, definición del FMI (pp) | 16,3 [1,1; 31,3] | 8,5 [0,3; 17,0] | -0,4 [-5,2; 3,6] |
 | H2: senda de 2022-2025, deuda en 2035 (pp del PIB) | 19,1 [-2,2; 30,2] | 5,3 [-3,5; 11,0] | 1,1 [-0,1; 3,9] |
 | Veredicto sobre H2 | Parcial | Parcial | No respaldada |
 
-Fuente: elaboración propia. Intervalos de 90%. Las tres columnas usan la misma muestra, de modo que las cifras en niveles difieren levemente de las de las tablas anteriores.
+Fuente: elaboración propia. Intervalos de 90%. Las tres columnas usan la misma muestra (110 trimestres), por lo que las cifras en niveles difieren levemente de las tablas anteriores; la fila de H2 sobre la probabilidad usa la definición operativa del FMI (con la métrica anual es 18,0 [5,8; 27,7], 10,1 [2,3; 18,0] y -2,7 [-9,2; 5,3], con los mismos veredictos).
 
-H1b no cambia. En las tres especificaciones la probabilidad con la definición del FMI es del orden de la del organismo y los intervalos incluyen su cifra. Con los órdenes de Hannan-Quinn, un rezago en la mixta y cuatro en diferencias, tampoco cambia, H1a se respalda en la mixta y no en diferencias, y H2 queda parcialmente respaldada en las dos. La condición (i) de H1a se cumple siempre. La condición (ii), en cambio, depende de si la probabilidad con el superávit en su máximo histórico queda por debajo del 1% del FMI. Esa probabilidad es 0,87% en niveles contra 1,07% y 1,44% en las alternativas, valores muy cercanos al umbral, y por eso el veredicto de H1a es frágil frente a la especificación. El efecto de la senda de la FED sobre la probabilidad se reduce a la mitad con la mixta y desaparece con diferencias, una lectura compatible con que el efecto estimado opere por la persistencia de los niveles del EMBI y del TCRM, que la diferenciación elimina.
+H1b no cambia. En las tres especificaciones la probabilidad con la definición del FMI es del orden de la del organismo y los intervalos incluyen su cifra. Con los órdenes de Hannan-Quinn, un rezago en la mixta y cuatro en diferencias, tampoco cambia; H1a se respalda en la mixta y no en diferencias, y H2 queda parcialmente respaldada en las dos. La condición (i) de H1a se cumple siempre. La condición (ii), en cambio, depende de si la probabilidad con el superávit en su máximo histórico queda por debajo del 1% del FMI. Esa probabilidad es 0,87% en niveles contra 1,08% y 1,44% en las alternativas, valores muy cercanos al umbral, y por eso el veredicto de H1a es frágil frente a la especificación. El efecto de la senda de la FED sobre la probabilidad se reduce a la mitad con la mixta y desaparece con diferencias, una lectura compatible con que el efecto estimado opere por la persistencia de los niveles del EMBI y del TCRM, que la diferenciación elimina.
 
 Diferenciar tampoco elimina la autocorrelación residual, ya que el p-valor del Portmanteau es 0,033 en niveles, 0,004 en la mixta y 0,041 en diferencias. Para elegir entre las especificaciones se comparó su pronóstico fuera de muestra del resultado primario, con origen recursivo desde 2015T4. El error cuadrático medio es menor en niveles, con 3,05 contra 3,41 en la mixta y 3,50 en diferencias a un trimestre, y 5,99 contra 8,61 y 9,38 a ocho. La prueba de Diebold y Mariano (1995), con la corrección de Harvey et al. (1997), rechaza la igualdad al 10% a ocho trimestres (p = 0,075 y 0,095). En las otras variables ninguna especificación pronostica mejor de manera sistemática. Por eso la tesis mantiene los niveles, e informa que la condición (ii) de H1a y el efecto de la FED dependen de esa decisión (sección 7.6).
 
