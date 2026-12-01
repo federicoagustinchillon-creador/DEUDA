@@ -33,6 +33,7 @@
 - Comín Comín, F. (2014). *Historia económica mundial: De los orígenes a la actualidad*. Alianza Editorial.
 - Cushman, D. O., y Zha, T. (1997). Identifying monetary policy in a small open economy under flexible exchange rates. *Journal of Monetary Economics*, *39*(3), 433–448. https://doi.org/10.1016/S0304-3932(97)00029-9
 - Damill, M., Frenkel, R., y Rapetti, M. (2015). Macroeconomic policy in Argentina during 2002-2013. *Comparative Economic Studies*, *57*(3), 369–400. https://doi.org/10.1057/ces.2015.3
+- Daude, C., Melguizo, Á., y Neut, A. (2010). *Fiscal policy in Latin America: Countercyclical and sustainable at last?* (OECD Development Centre Working Papers No. 291). OECD Publishing. https://doi.org/10.1787/5kmbj3b5t4f4-en
 - della Paolera, G., y Taylor, A. M. (2001). *Straining at the anchor: The Argentine currency board and the search for macroeconomic stability, 1880-1935*. University of Chicago Press.
 - Diamand, M. (1972). La estructura productiva desequilibrada argentina y el tipo de cambio. *Desarrollo Económico*, *12*(45), 25–47. https://doi.org/10.2307/3465991
 - Díaz Alejandro, C. F. (1970). *Essays on the economic history of the Argentine Republic*. Yale University Press.
