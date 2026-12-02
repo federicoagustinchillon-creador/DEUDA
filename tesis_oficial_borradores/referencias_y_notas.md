@@ -73,7 +73,7 @@
 - Mendoza, E. G., y Oviedo, P. M. (2009). Public debt, fiscal solvency and macroeconomic uncertainty in Latin America: The cases of Brazil, Colombia, Costa Rica and Mexico. *Economía Mexicana. Nueva Época*, *18*(2), 133–177.
 - Ministerio de Economía de la Nación [MECON]. (s. f.). *Esquema ahorro-inversión-financiamiento del Sector Público Nacional, base caja* [Dataset 379; conjunto de datos]. Secretaría de Hacienda; API de Series de Tiempo, datos.gob.ar. https://apis.datos.gob.ar/series/
 - Neumeyer, P. A., y Perri, F. (2005). Business cycles in emerging economies: The role of interest rates. *Journal of Monetary Economics*, *52*(2), 345–380. https://doi.org/10.1016/j.jmoneco.2004.04.011
-- Oficina de Presupuesto del Congreso [OPC]. (2026). *Operaciones de deuda pública, julio 2026*. https://www.opc.gob.ar/deuda-publica/
+- Oficina de Presupuesto del Congreso [OPC]. (2026, 10 de septiembre). *Operaciones de deuda pública, julio 2026*. https://www.opc.gob.ar/deuda-publica/
 - Perron, P. (1989). The great crash, the oil price shock, and the unit root hypothesis. *Econometrica*, *57*(6), 1361–1401. https://doi.org/10.2307/1913712
 - Pesaran, M. H., y Smith, R. (1995). Estimating long-run relationships from dynamic heterogeneous panels. *Journal of Econometrics*, *68*(1), 79–113. https://doi.org/10.1016/0304-4076(94)01644-F
 - Porto, A. (2020). *Evolución del sector público argentino en el largo plazo* (Documento de Trabajo N.° 36). CEFIP, Universidad Nacional de La Plata. https://www.mfp.econo.unlp.edu.ar/wp-content/uploads/2020/06/DocTrab36.pdf
