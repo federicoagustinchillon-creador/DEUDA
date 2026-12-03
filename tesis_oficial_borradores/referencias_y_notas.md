@@ -40,6 +40,7 @@
 - Diebold, F. X., y Mariano, R. S. (1995). Comparing predictive accuracy. *Journal of Business & Economic Statistics*, *13*(3), 253–263. https://doi.org/10.1080/07350015.1995.10524599
 - Eichengreen, B., Hausmann, R., y Panizza, U. (2003). *Currency mismatches, debt intolerance and original sin: Why they are not the same and why it matters* (NBER Working Paper No. 10036). National Bureau of Economic Research. https://doi.org/10.3386/w10036
 - Engle, R. F. (1982). Autoregressive conditional heteroscedasticity with estimates of the variance of United Kingdom inflation. *Econometrica*, *50*(4), 987–1007. https://doi.org/10.2307/1912773
+- Engle, R. F., y Granger, C. W. J. (1987). Co-integration and error correction: Representation, estimation, and testing. *Econometrica*, *55*(2), 251–276. https://doi.org/10.2307/1913236
 - Everaert, G., y Jansen, S. (2018). On the estimation of panel fiscal reaction functions: Heterogeneity or fiscal fatigue? *Economic Modelling*, *70*, 87–96. https://doi.org/10.1016/j.econmod.2017.10.014
 - Favero, C., y Giavazzi, F. (2007). *Debt and the effects of fiscal policy* (NBER Working Paper No. 12822). National Bureau of Economic Research. https://doi.org/10.3386/w12822
 - Federal Reserve Bank of Atlanta. (s. f.). *Wu-Xia shadow federal funds rate* [Conjunto de datos]. https://www.atlantafed.org/cqer/research/wu-xia-shadow-federal-funds-rate
@@ -61,6 +62,7 @@
 - Instituto Nacional de Estadística y Censos [INDEC]. (s. f.). *Cuentas nacionales: Oferta y demanda globales, PIB a precios corrientes y constantes (bases 1993 y 2004)* [Conjunto de datos]. API de Series de Tiempo, datos.gob.ar. https://apis.datos.gob.ar/series/
 - Ivanov, V., y Kilian, L. (2005). A practitioner's guide to lag order selection for VAR impulse response analysis. *Studies in Nonlinear Dynamics and Econometrics*, *9*(1), artículo 2. https://doi.org/10.2202/1558-3708.1219
 - Jarque, C. M., y Bera, A. K. (1987). A test for normality of observations and regression residuals. *International Statistical Review*, *55*(2), 163–172. https://doi.org/10.2307/1403192
+- Johansen, S. (1991). Estimation and hypothesis testing of cointegration vectors in Gaussian vector autoregressive models. *Econometrica*, *59*(6), 1551–1580. https://doi.org/10.2307/2938278
 - Kalemli-Özcan, Ş. (2019). *U.S. monetary policy and international risk spillovers* (NBER Working Paper No. 26297). National Bureau of Economic Research. https://doi.org/10.3386/w26297
 - Kaminsky, G., Lizondo, S., y Reinhart, C. M. (1998). Leading indicators of currency crises. *IMF Staff Papers*, *45*(1), 1–48. https://doi.org/10.2307/3867328
 - Kilian, L. (1998). Small-sample confidence intervals for impulse response functions. *The Review of Economics and Statistics*, *80*(2), 218–230. https://doi.org/10.1162/003465398557465

@@ -51,6 +51,12 @@ Fuente: elaboración propia con datos del BCRA, J.P. Morgan (serie diaria public
 
 El empalme reproduce el nivel y subestima el salto de la crisis de 2001: si tiene un sesgo, atenúa la volatilidad de 1996-1998 y tiende a subestimar las probabilidades. Con datos desde 1999, sin empalme, los resultados casi no cambian (sección A.10).
 
+### Prueba de cointegración del empalme del EMBI
+
+El empalme supone que el EMBI y el diferencial de tasas guardan una relación estable de largo plazo, y eso se puede contrastar con una prueba de cointegración. En la superposición, de diciembre de 1998 a septiembre de 2001, las dos series tienen raíz unitaria según la prueba ADF (p-valores mayores que 0,99). La prueba de Engle y Granger (1987) no rechaza la ausencia de cointegración ni con datos mensuales (34 observaciones, p = 0,71) ni con trimestrales (11 observaciones, p = 0,18). La prueba de traza de Johansen (1991), con datos mensuales y un rezago en diferencias, da 15,3, apenas por debajo del valor crítico de 15,5 al 5%; con dos rezagos baja a 10,8.
+
+Las pruebas no confirman la cointegración, aunque tienen poco poder en esta muestra: es corta y termina en la previa de la crisis de 2001, cuando el EMBI subió bastante más que el diferencial (Tabla A.3). Por eso la validación del empalme descansa en el pronóstico fuera de muestra. El costo de un empalme imperfecto es acotado, porque el EMBI reconstruido solo entra en 1997T4-1998T3, y con datos desde 1999, sin empalme, los resultados casi no cambian (sección A.10). El cálculo está en `codigo/ingesta_datos/cointegracion_empalme_embi.py`.
+
 **Tabla A.4. Valores trimestrales empalmados del EMBI y del TCRM, 1996-1998**
 
 | Trimestre | EMBI empalmado (pb) | TCRM empalmado |
