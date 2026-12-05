@@ -123,7 +123,7 @@ def add_kpi_card(slide, x, y, w, h, label: str, value: str, sub: str, accent: RG
 
     p1 = tf.paragraphs[0]
     r1 = p1.add_run()
-    r1.text = label.upper()
+    r1.text = label.upper().replace("Ρ", "ρ")
     r1.font.name = FONT_SANS
     r1.font.size = Pt(8.5)
     r1.font.bold = True
@@ -443,13 +443,13 @@ def build_deck():
     add_header(s4, "Marco Teórico", "Por qué la solvencia asintótica de Bohn no garantiza estabilización a 10 años", 4)
 
     add_callout(s4, 0.45, 1.05, 6.05, 1.45, "Identidad de acumulación de la deuda (con valuación cambiaria)",
-                "d_t = d_{t-1} · M_t − pb_t + sf_t + ri_t\n"
-                "M_t = [(1 + i_t + (1−a)·x_t)(1 + (1−a)·e_t)] / [(1 + π_t)(1 + g_t)]\n"
-                "Con a = 0,422 (proporción en pesos federal), una depreciación real e_t encarece directamente el 57,8% en moneda extranjera.",
+                "dₜ = dₜ₋₁ · Mₜ − pbₜ + sfₜ + riₜ\n"
+                "Mₜ = [(1 + iₜ + (1−a)·xₜ)(1 + (1−a)·eₜ)] / [(1 + πₜ)(1 + gₜ)]\n"
+                "Con a = 0,422 (proporción en pesos federal), una depreciación real eₜ encarece directamente el 57,8% en moneda extranjera.",
                 NAVY, CARD_BG)
 
     add_callout(s4, 6.80, 1.05, 6.08, 1.45, "Regla fiscal de Bohn (1998) y restricción de corto/mediano plazo",
-                "pb_t = α + ρ · d_{t-1} + γ · z_t + u_t\n"
+                "pbₜ = α + ρ · dₜ₋₁ + γ · zₜ + uₜ\n"
                 "• ρ > 0 asegura solvencia asintótica, pero la ratio solo converge si ρ > (r − g)/(1 + g).\n"
                 "• En crisis externas con depreciación real y riesgo país alto, (r − g) supera holgadamente ρ y la fatiga fiscal (Ghosh et al., 2013) pone techo al ajuste.",
                 ORANGE, SOFT_ORANGE_BG)
@@ -458,9 +458,9 @@ def build_deck():
         s4, 0.45, 2.75, 12.43, 2.45,
         ["Dimensión", "Definición operativa del FMI (FMI, 2022, recuadro 3 y párr. 63)", "Métrica anual complementaria (esta tesis)"],
         [
-            ["Qué mide", "Si el resultado primario previsto en T cubre el primario estabilizador calculado con shocks promediados desde 2026.", "Si el resultado primario previsto en T alcanza para estabilizar la deuda en ese año específico (d_T ≤ d_{T-1})."],
+            ["Qué mide", "Si el resultado primario previsto en T cubre el primario estabilizador calculado con shocks promediados desde 2026.", "Si el resultado primario previsto en T alcanza para estabilizar la deuda en ese año específico (dₜ ≤ dₜ₋₁)."],
             ["Valuación cambiaria (TCRM)", "Excluida por construcción (asume variación nula del desvío de TCRM).", "Incluida año por año sobre el tramo dolarizado (1 − a = 57,8%)."],
-            ["Ajuste stock-flujo (sf_T)", "Excluido por construcción.", "Incluido y escalado por perímetro de deuda en pesos."],
+            ["Ajuste stock-flujo (sfₜ)", "Excluido por construcción.", "Incluido y escalado por perímetro de deuda en pesos."],
             ["Rol en la tesis", "Métrica principal de contraste para H1b y H1a(ii) (comparabilidad directa).", "Métrica complementaria que capta la exposición cambiaria anual."],
         ],
         col_widths=[2.25, 5.20, 4.98],
@@ -669,13 +669,13 @@ def build_deck():
     add_header(s10, "Resultados · Hipótesis H2", "Repetir la senda FED 2022–2025 suma +18,4 pp a la probabilidad de no estabilización", 10)
 
     add_picture_fit(
-        s10, FIG_DIR / "fig6_5_probabilidad_no_estabilizacion.png",
+        s10, FIG_DIR / "fig5_3_fed_y_vix.png",
         0.40, 1.02, 6.50, 5.75,
-        "Figura 6.5. Probabilidad de no estabilización en 2031 y 2035 ante escenarios de endurecimiento de la FED."
+        "Figura 5.3. Tasa de la FED (tasa sombra Wu-Xia en el límite cero) e índice VIX, 1996–2025 (incluye senda 2022–2025)."
     )
 
     add_styled_table(
-        s10, 7.15, 1.05, 5.73, 2.55,
+        s10, 7.15, 1.05, 5.73, 2.35,
         ["Escenario FED (efecto en 2035)", "Δ Prob. anual", "Δ Prob. FMI", "Δ Deuda media"],
         [
             ["+1 DE permanente (+0,501 pp)", "+1,9 pp*", "+1,1 pp", "+2,4 pp PIB"],
@@ -685,6 +685,14 @@ def build_deck():
         highlight_rows={1},
         font_pt=8.8,
     )
+    nt = s10.shapes.add_textbox(Inches(7.15), Inches(3.44), Inches(5.73), Inches(0.26))
+    nt.text_frame.margin_left = nt.text_frame.margin_top = 0
+    rn = nt.text_frame.paragraphs[0].add_run()
+    rn.text = "* IC 90% excluye cero.  ** Resiste además la corrección de Bonferroni (IC 95%)."
+    rn.font.name = FONT_SANS
+    rn.font.size = Pt(8.0)
+    rn.font.italic = True
+    rn.font.color.rgb = SLATE
 
     add_kpi_card(s10, 7.15, 3.80, 2.78, 1.18, "Canal directo en dólares", "77%", "14,8 de 19,3 pp entran por la identidad", ORANGE, ORANGE)
     add_kpi_card(s10, 10.10, 3.80, 2.78, 1.18, "Robustez senda 2022–25", "20 / 21", "Excluye 0 en 20 de 21 specs (excep. 2004)", NAVY, NAVY)
@@ -767,7 +775,7 @@ def build_deck():
 
     lims = [
         ("Condicionado al escenario base del FMI",
-         "Todas las probabilidades suponen vigente la senda macro del FMI (2026) —donde r < g toda la década— y que la estructura histórica 1996–2025 sigue gobernando los shocks.", NAVY),
+         "Todas las probabilidades suponen vigente la senda macro del FMI (2026) (donde r < g toda la década) y que la estructura histórica 1996–2025 sigue gobernando los shocks.", NAVY),
         ("Muestra única y autocorrelación residual",
          "Con 111 trimestres de un solo país atravesado por crisis, queda autocorrelación residual leve (Portmanteau p = 0,031) y baja precisión en las IRF individuales ante la FED.", ORANGE),
         ("Supuestos estructurales fijos",
@@ -892,9 +900,9 @@ def build_deck():
     pr1 = tfr.add_paragraph(); pr1.space_before = Pt(4); pr1.line_spacing = 1.2
     rr1 = pr1.add_run()
     rr1.text = (
-        "Blanchard & Perotti (2002) · Bohn (1998, 2007) · Brüggemann, Jentsch & Trenkler (2016) · Calvo, Izquierdo & Talvi (2003) · "
-        "Celasun, Debrun & Ostry (2006) · Favero & Giavazzi (2007) · FMI (2021, 2022, 2026) · Ghosh et al. (2013) · "
-        "Neumeyer & Perri (2005) · Sims, Stock & Watson (1990) · Uribe & Yue (2006) · Wu & Xia (2016)."
+        "Blanchard y Perotti (2002) · Bohn (1998, 2007) · Brüggemann, Jentsch y Trenkler (2016) · Calvo, Izquierdo y Talvi (2003) · "
+        "Celasun, Debrun y Ostry (2006) · Favero y Giavazzi (2007) · FMI (2021, 2022, 2026) · Ghosh et al. (2013) · "
+        "Neumeyer y Perri (2005) · Sims, Stock y Watson (1990) · Uribe y Yue (2006) · Wu y Xia (2016)."
     )
     rr1.font.name = FONT_SANS; rr1.font.size = Pt(9.5); rr1.font.color.rgb = LIGHT_SLATE
 
