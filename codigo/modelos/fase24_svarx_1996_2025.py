@@ -41,8 +41,8 @@ Rezagos: el criterio de Schwarz (SIC), que Ivanov y Kilian (2005) recomiendan pa
 trimestrales con menos de 120 observaciones, y, si sus residuos tienen autocorrelacion, el
 menor orden mayor que pasa la prueba de Portmanteau (Lutkepohl, 2005, cap. 4); siempre estable.
 Inferencia: bootstrap de bloques moviles sobre los residuos, de diseno recursivo (Bruggemann,
-Jentsch y Trenkler, 2016), valido con autocorrelacion residual remanente y heterocedasticidad
-condicional; intervalos de percentil de Hall (1992), que corrigen el sesgo de la distribucion
+Jentsch y Trenkler, 2016), valido bajo heterocedasticidad condicional de forma desconocida
+(VAR estable e innovaciones sin autocorrelacion serial); intervalos de percentil de Hall (1992), que corrigen el sesgo de la distribucion
 bootstrap. Semilla fija. Las replicas fallidas se cuentan, no se rellenan.
 
 Uso:

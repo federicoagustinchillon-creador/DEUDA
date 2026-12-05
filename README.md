@@ -13,6 +13,7 @@ Autores: Santiago Páez, Federico Chillón y Emiliano Carricondo. Director: Pabl
 | Si querés... | Andá a |
 |---|---|
 | Leer la tesis | [`tesis/Tesis.pdf`](tesis/Tesis.pdf) |
+| Ver la presentación de defensa | [`tesis/Presentacion_Defensa_Tesis_Deuda_2026.pptx`](tesis/Presentacion_Defensa_Tesis_Deuda_2026.pptx) (generada por `codigo/generar_presentacion_defensa.py`) |
 | Comentar el texto en Word | [`tesis_oficial_borradores/para_el_grupo/Tesis_borrador.docx`](tesis_oficial_borradores/para_el_grupo/Tesis_borrador.docx) |
 | Editar un capítulo | [`tesis_oficial_borradores/`](tesis_oficial_borradores/): un `.md` por capítulo (`resumen`, `introduccion`, `antecedentes`, `marco_teorico`, `metodologia`, `datos`, `resultados`, `discusion`, `conclusiones`, `apendice`). El LaTeX de `tesis/capitulos/` se genera desde ahí, no se edita a mano |
 | Saber de dónde sale un número | [`tesis_oficial_borradores/_hoja_de_numeros.md`](tesis_oficial_borradores/_hoja_de_numeros.md), generada por `codigo/modelos/hoja_de_numeros.py` a partir de `resultados/tablas/` |
@@ -20,7 +21,7 @@ Autores: Santiago Páez, Federico Chillón y Emiliano Carricondo. Director: Pabl
 | Replicar las cifras | [`codigo/GUIA_DE_EJECUCION.md`](codigo/GUIA_DE_EJECUCION.md) |
 | Documentos para el grupo y el director | [`tesis_oficial_borradores/para_el_grupo/`](tesis_oficial_borradores/para_el_grupo/): plan de labor, propuesta metodológica, guía de defensa, revisión crítica, seguimiento de tareas y Excel de datos y resultados |
 
-El trabajo del grupo avanza por ramas y *pull requests*. La rama `main` contiene la versión más reciente, con la auditoría integral de noviembre de 2026. Las ramas `revision-var-vecm` y `var-restringido` guardan versiones anteriores del modelo (VECM y DOLS sobre 2004-2025) que ya no intervienen en la tesis.
+El trabajo del grupo avanza por ramas y *pull requests*. La rama `main` contiene la versión más reciente, con la auditoría integral y verificación forense de citas de diciembre de 2026. Las ramas `revision-var-vecm` y `var-restringido` guardan versiones anteriores del modelo (VECM y DOLS sobre 2004-2025) que ya no intervienen en la tesis.
 
 ## 1. Pregunta y diseño
 
