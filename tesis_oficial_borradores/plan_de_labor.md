@@ -19,7 +19,7 @@ Palabras clave: deuda pública; sostenibilidad de la deuda; vectores autorregres
 
 # 1. Introducción y motivación del estudio
 
-La historia económica argentina repite un ciclo conocido de endeudamiento externo, interrupción de los flujos de capital y cesación de pagos (Rapoport, 2020; Reinhart y Rogoff, 2009). El *default* de 2001 y la reestructuración de 2020 dejaron a la vista hasta qué punto la economía depende de la disponibilidad de divisas. La administración que asumió en diciembre de 2023 heredó un *stock* elevado de pasivos y un acceso muy limitado al crédito voluntario. A partir de 2024 el Tesoro pasó a registrar superávit primario y en diciembre de 2025 volvió a colocar un bono en dólares, bajo ley local y a un rendimiento de 9,26% anual (Secretaría de Finanzas, 2025; Fondo Monetario Internacional [FMI], 2026, anexo II, nota 2). A fines de julio de 2026, la deuda en moneda extranjera de la Administración Central sumaba USD 248.458 millones (Oficina de Presupuesto del Congreso [OPC], 2026). A esa deuda hay que sumarle la que durante buena parte del período quedó en el balance del Banco Central de la República Argentina (BCRA), cuyos pasivos alcanzaron 19,2% del producto interno bruto (PIB) en 2023, incluidos 14,9% en moneda local y 4,3% en moneda extranjera (FMI, 2026, anexo II, cuadro 2).
+La historia económica argentina repite un ciclo conocido de endeudamiento externo, interrupción de los flujos de capital y cesación de pagos (Rapoport, 2020; Reinhart y Rogoff, 2009). El *default* de 2001 y la reestructuración de 2020 dejaron a la vista hasta qué punto la economía depende de la disponibilidad de divisas. La administración que asumió en diciembre de 2023 heredó un *stock* elevado de pasivos y un acceso muy limitado al crédito voluntario. A partir de 2024 el Tesoro pasó a registrar superávit primario y en diciembre de 2025 volvió a colocar un bono en dólares, bajo ley local y a un rendimiento de 9,26% anual (Fondo Monetario Internacional [FMI], 2026, anexo II, nota 2; Secretaría de Finanzas, 2025). A fines de julio de 2026, la deuda en moneda extranjera de la Administración Central sumaba USD 248.458 millones (Oficina de Presupuesto del Congreso [OPC], 2026). A esa deuda hay que sumarle la que durante buena parte del período quedó en el balance del Banco Central de la República Argentina (BCRA), cuyos pasivos alcanzaron 19,2% del producto interno bruto (PIB) en 2023, incluidos 14,9% en moneda local y 4,3% en moneda extranjera (FMI, 2026, anexo II, cuadro 2).
 
 El programa vigente con el FMI pone al superávit primario en el centro de la sostenibilidad de la deuda. El problema que motiva el estudio es si ese superávit alcanza para estabilizar la deuda en el mediano plazo o si el crecimiento, el tipo de cambio real y el riesgo país pesan más que el resultado fiscal. Con más de la mitad de la deuda federal bruta en moneda extranjera, una depreciación real puede mover el cociente de deuda más que varios años de ajuste fiscal.
 
@@ -126,25 +126,25 @@ Adler, G., y Sosa, S. (2013). *External conditions and debt sustainability in La
 
 Ando, S., Mishra, P., Patel, N., Peralta-Alva, A., y Presbitero, A. F. (2025). Fiscal consolidation and public debt. *Journal of Economic Dynamics and Control*, *170*, artículo 104998. https://doi.org/10.1016/j.jedc.2024.104998
 
-Aruguete, E. (2021). Crisis de balanza de pagos y recuperación de la sostenibilidad de la deuda pública en la Argentina (2016-2020). *Revista Estado y Políticas Públicas*, (16), 101-123.
+Aruguete, E. (2021). Crisis de balanza de pagos y recuperación de la sostenibilidad de la deuda pública en la Argentina (2016–2020). *Revista Estado y Políticas Públicas*, (16), 101–123.
 
-Bai, J., y Perron, P. (2003). Computation and analysis of multiple structural change models. *Journal of Applied Econometrics*, *18*(1), 1-22. https://doi.org/10.1002/jae.659
+Bai, J., y Perron, P. (2003). Computation and analysis of multiple structural change models. *Journal of Applied Econometrics*, *18*(1), 1–22. https://doi.org/10.1002/jae.659
 
-Blanchard, O. J., y Quah, D. (1989). The dynamic effects of aggregate demand and supply disturbances. *American Economic Review*, *79*(4), 655-673.
+Blanchard, O. J., y Quah, D. (1989). The dynamic effects of aggregate demand and supply disturbances. *American Economic Review*, *79*(4), 655–673.
 
-Blanchard, O., y Perotti, R. (2002). An empirical characterization of the dynamic effects of changes in government spending and taxes on output. *Quarterly Journal of Economics*, *117*(4), 1329-1368. https://doi.org/10.1162/003355302320935043
+Blanchard, O., y Perotti, R. (2002). An empirical characterization of the dynamic effects of changes in government spending and taxes on output. *Quarterly Journal of Economics*, *117*(4), 1329–1368. https://doi.org/10.1162/003355302320935043
 
-Bohn, H. (1998). The behavior of U.S. public debt and deficits. *Quarterly Journal of Economics*, *113*(3), 949-963. https://doi.org/10.1162/003355398555793
+Bohn, H. (1998). The behavior of U.S. public debt and deficits. *Quarterly Journal of Economics*, *113*(3), 949–963. https://doi.org/10.1162/003355398555793
 
-Brüggemann, R., Jentsch, C., y Trenkler, C. (2016). Inference in VARs with conditional heteroskedasticity of unknown form. *Journal of Econometrics*, *191*(1), 69-85. https://doi.org/10.1016/j.jeconom.2015.10.004
+Brüggemann, R., Jentsch, C., y Trenkler, C. (2016). Inference in VARs with conditional heteroskedasticity of unknown form. *Journal of Econometrics*, *191*(1), 69–85. https://doi.org/10.1016/j.jeconom.2015.10.004
 
 Calvo, G. A., Izquierdo, A., y Talvi, E. (2003). *Sudden stops, the real exchange rate, and fiscal sustainability: Argentina's lessons* (NBER Working Paper No. 9828). National Bureau of Economic Research. https://doi.org/10.3386/w9828
 
-Canova, F. (2005). The transmission of US shocks to Latin America. *Journal of Applied Econometrics*, *20*(2), 229-251. https://doi.org/10.1002/jae.837
+Canova, F. (2005). The transmission of US shocks to Latin America. *Journal of Applied Econometrics*, *20*(2), 229–251. https://doi.org/10.1002/jae.837
 
 Celasun, O., Debrun, X., y Ostry, J. D. (2006). *Primary surplus behavior and risks to fiscal sustainability in emerging market countries: A "fan-chart" approach* (IMF Working Paper No. 06/67). Fondo Monetario Internacional. https://doi.org/10.5089/9781451863277.001
 
-Dickey, D. A., y Fuller, W. A. (1979). Distribution of the estimators for autoregressive time series with a unit root. *Journal of the American Statistical Association*, *74*(366), 427-431. https://doi.org/10.2307/2286348
+Dickey, D. A., y Fuller, W. A. (1979). Distribution of the estimators for autoregressive time series with a unit root. *Journal of the American Statistical Association*, *74*(366), 427–431. https://doi.org/10.2307/2286348
 
 Favero, C., y Giavazzi, F. (2007). *Debt and the effects of fiscal policy* (NBER Working Paper No. 12822). National Bureau of Economic Research. https://doi.org/10.3386/w12822
 
@@ -156,19 +156,19 @@ Fondo Monetario Internacional [FMI]. (2025). *Argentina: Request for an extended
 
 Fondo Monetario Internacional [FMI]. (2026). *Argentina: 2026 Article IV consultation, second review under the extended arrangement under the Extended Fund Facility, requests for a waiver of nonobservance of a performance criterion, modification of performance criteria, and financing assurances review* (IMF Country Report No. 26/105). https://doi.org/10.5089/9798229046831.002
 
-Fry, R., y Pagan, A. (2011). Sign restrictions in structural vector autoregressions: A critical review. *Journal of Economic Literature*, *49*(4), 938-960. https://doi.org/10.1257/jel.49.4.938
+Fry, R., y Pagan, A. (2011). Sign restrictions in structural vector autoregressions: A critical review. *Journal of Economic Literature*, *49*(4), 938–960. https://doi.org/10.1257/jel.49.4.938
 
-Ghosh, A. R., Kim, J. I., Mendoza, E. G., Ostry, J. D., y Qureshi, M. S. (2013). Fiscal fatigue, fiscal space and debt sustainability in advanced economies. *The Economic Journal*, *123*(566), F4-F30. https://doi.org/10.1111/ecoj.12010
+Ghosh, A. R., Kim, J. I., Mendoza, E. G., Ostry, J. D., y Qureshi, M. S. (2013). Fiscal fatigue, fiscal space and debt sustainability in advanced economies. *The Economic Journal*, *123*(566), F4–F30. https://doi.org/10.1111/ecoj.12010
 
 Hall, P. (1992). *The bootstrap and Edgeworth expansion*. Springer. https://doi.org/10.1007/978-1-4612-4384-7
 
 Ivanov, V., y Kilian, L. (2005). A practitioner's guide to lag order selection for VAR impulse response analysis. *Studies in Nonlinear Dynamics and Econometrics*, *9*(1), artículo 2. https://doi.org/10.2202/1558-3708.1219
 
-Kilian, L. (1998). Small-sample confidence intervals for impulse response functions. *The Review of Economics and Statistics*, *80*(2), 218-230. https://doi.org/10.1162/003465398557465
+Kilian, L. (1998). Small-sample confidence intervals for impulse response functions. *The Review of Economics and Statistics*, *80*(2), 218–230. https://doi.org/10.1162/003465398557465
 
-Kwiatkowski, D., Phillips, P. C. B., Schmidt, P., y Shin, Y. (1992). Testing the null hypothesis of stationarity against the alternative of a unit root: How sure are we that economic time series have a unit root? *Journal of Econometrics*, *54*(1-3), 159-178. https://doi.org/10.1016/0304-4076(92)90104-Y
+Kwiatkowski, D., Phillips, P. C. B., Schmidt, P., y Shin, Y. (1992). Testing the null hypothesis of stationarity against the alternative of a unit root: How sure are we that economic time series have a unit root? *Journal of Econometrics*, *54*(1–3), 159–178. https://doi.org/10.1016/0304-4076(92)90104-Y
 
-Levy Yeyati, E., y Sturzenegger, F. (2023). A balance-sheet approach to fiscal sustainability. *Fiscal Studies*, *44*(1), 61-84. https://doi.org/10.1111/1475-5890.12319
+Levy Yeyati, E., y Sturzenegger, F. (2023). A balance-sheet approach to fiscal sustainability. *Fiscal Studies*, *44*(1), 61–84. https://doi.org/10.1111/1475-5890.12319
 
 Ley 27.612 de Fortalecimiento de la Sostenibilidad de la Deuda Pública. (2021, 3 de marzo). Boletín Oficial de la República Argentina.
 
@@ -176,26 +176,26 @@ Lütkepohl, H. (2005). *New introduction to multiple time series analysis*. Spri
 
 Medeiros, J. (2012). *Stochastic debt simulation using VAR models and a panel fiscal reaction function: Results for a selected number of countries* (European Economy Economic Papers No. 459). Comisión Europea. https://doi.org/10.2765/26084
 
-Neumeyer, P. A., y Perri, F. (2005). Business cycles in emerging economies: The role of interest rates. *Journal of Monetary Economics*, *52*(2), 345-380. https://doi.org/10.1016/j.jmoneco.2004.04.011
+Neumeyer, P. A., y Perri, F. (2005). Business cycles in emerging economies: The role of interest rates. *Journal of Monetary Economics*, *52*(2), 345–380. https://doi.org/10.1016/j.jmoneco.2004.04.011
 
 Oficina de Presupuesto del Congreso [OPC]. (2026, 10 de septiembre). *Operaciones de deuda pública, julio 2026*. https://www.opc.gob.ar/deuda-publica/
 
-Rapoport, M. (2020). *Historia económica, política y social de la Argentina (1880-2003)*. Crítica.
+Rapoport, M. (2020). *Historia económica, política y social de la Argentina (1880–2003)*. Crítica.
 
 Reinhart, C. M., y Rogoff, K. S. (2009). *This time is different: Eight centuries of financial folly*. Princeton University Press.
 
-Rodríguez, A. (2023). Financiamiento y sostenibilidad de la deuda pública: El caso de la economía argentina (2001-2022). *Ciencias Económicas*, *2*(20), e0032. https://doi.org/10.14409/rce.2023.20.e0032
+Rodríguez, A. (2023). Financiamiento y sostenibilidad de la deuda pública: El caso de la economía argentina (2001–2022). *Ciencias Económicas*, *2*(20), e0032. https://doi.org/10.14409/rce.2023.20.e0032
 
 Sanches, P. (2019). *Análisis de la sostenibilidad de la deuda soberana argentina. 2019-2023* [Tesis de maestría en Economía Aplicada]. Universidad Torcuato Di Tella.
 
 Secretaría de Finanzas. (2025, 10 de diciembre). *Resultado de licitación del Bono del Tesoro Nacional en dólares estadounidenses 6,50% con vencimiento 30 de noviembre de 2029* [Comunicado]. Ministerio de Economía de la Nación. https://www.argentina.gob.ar/noticias/resultado-de-licitacion-del-bono-del-tesoro-nacional-en-dolares-estadounidenses-650-con
 
-Sims, C. A., Stock, J. H., y Watson, M. W. (1990). Inference in linear time series models with some unit roots. *Econometrica*, *58*(1), 113-144. https://doi.org/10.2307/2938337
+Sims, C. A., Stock, J. H., y Watson, M. W. (1990). Inference in linear time series models with some unit roots. *Econometrica*, *58*(1), 113–144. https://doi.org/10.2307/2938337
 
-Uhlig, H. (2005). What are the effects of monetary policy on output? Results from an agnostic identification procedure. *Journal of Monetary Economics*, *52*(2), 381-419. https://doi.org/10.1016/j.jmoneco.2004.05.007
+Uhlig, H. (2005). What are the effects of monetary policy on output? Results from an agnostic identification procedure. *Journal of Monetary Economics*, *52*(2), 381–419. https://doi.org/10.1016/j.jmoneco.2004.05.007
 
-Uribe, M., y Yue, V. Z. (2006). Country spreads and emerging countries: Who drives whom? *Journal of International Economics*, *69*(1), 6-36. https://doi.org/10.1016/j.jinteco.2005.04.003
+Uribe, M., y Yue, V. Z. (2006). Country spreads and emerging countries: Who drives whom? *Journal of International Economics*, *69*(1), 6–36. https://doi.org/10.1016/j.jinteco.2005.04.003
 
-Wu, J. C., y Xia, F. D. (2016). Measuring the macroeconomic impact of monetary policy at the zero lower bound. *Journal of Money, Credit and Banking*, *48*(2-3), 253-291. https://doi.org/10.1111/jmcb.12300
+Wu, J. C., y Xia, F. D. (2016). Measuring the macroeconomic impact of monetary policy at the zero lower bound. *Journal of Money, Credit and Banking*, *48*(2–3), 253–291. https://doi.org/10.1111/jmcb.12300
 
-Zivot, E., y Andrews, D. W. K. (1992). Further evidence on the great crash, the oil-price shock, and the unit-root hypothesis. *Journal of Business and Economic Statistics*, *10*(3), 251-270. https://doi.org/10.1080/07350015.1992.10509904
+Zivot, E., y Andrews, D. W. K. (1992). Further evidence on the great crash, the oil-price shock, and the unit-root hypothesis. *Journal of Business and Economic Statistics*, *10*(3), 251–270. https://doi.org/10.1080/07350015.1992.10509904
